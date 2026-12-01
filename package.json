@@ -1,0 +1,25 @@
+{
+  "name": "nordonia-athletics",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "refresh": "node refresh-data.mjs",
+    "icons": "node make-icons.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright": "^1.49.1",
+    "sharp": "^0.33.5",
+    "vite": "^6.0.5"
+  },
+  "description": "Nordonia Knights athletics information app (Nordonia High School, Macedonia, Ohio)"
+}
