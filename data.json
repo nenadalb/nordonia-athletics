@@ -1,36 +1,810 @@
 {
-  "updatedAt": null,
+  "updatedAt": "2026-12-01T01:08:48.192Z",
   "schoolYear": "2026-27",
-  "seasonNotes": [],
-  "health": {},
-  "source": "Awaiting first scheduled refresh",
+  "seasonNotes": [
+    "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
+    "Boys Cross Country: no schedule rows recognised on https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
+    "Boys Cross Country: MaxPreps skipped (season could not be confirmed)",
+    "Girls Cross Country: no schedule rows recognised on https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
+    "Girls Cross Country: MaxPreps skipped (season could not be confirmed)",
+    "Boys Soccer: no schedule rows recognised on https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule",
+    "Girls Soccer: no schedule rows recognised on https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule",
+    "Boys Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
+    "Boys Golf: no schedule rows recognised on https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=schedule",
+    "Boys Golf: MaxPreps skipped (season could not be confirmed)",
+    "Girls Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
+    "Girls Golf: no schedule rows recognised on https://52306.digitalsports.com/team/girls-golf/?level_id=2&season_id=3&ds_menu=schedule",
+    "Girls Golf: MaxPreps skipped (season could not be confirmed)",
+    "Girls Tennis: no schedule rows recognised on https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule",
+    "Girls Tennis: MaxPreps skipped (season could not be confirmed)",
+    "Boys Basketball: no schedule rows recognised on https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule",
+    "Boys Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
+    "Boys Bowling: MaxPreps skipped (season could not be confirmed)",
+    "Girls Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
+    "Girls Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule",
+    "Girls Bowling: MaxPreps skipped (season could not be confirmed)",
+    "Ice Hockey: no schedule rows recognised on https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
+    "Boys Swimming: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
+    "Boys Swimming: no schedule rows recognised on https://52306.digitalsports.com/team/boys-swimming/?level_id=2&season_id=4&ds_menu=schedule",
+    "Boys Swimming: MaxPreps skipped (season could not be confirmed)",
+    "Girls Swimming: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
+    "Girls Swimming: no schedule rows recognised on https://52306.digitalsports.com/team/girls-swimming/?level_id=2&season_id=4&ds_menu=schedule",
+    "Boys Wrestling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
+    "Boys Wrestling: no schedule rows recognised on https://52306.digitalsports.com/team/boys-wrestling/?level_id=2&season_id=4&ds_menu=schedule",
+    "Indoor Track: no schedule rows recognised on https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=schedule",
+    "Boys Baseball: no schedule rows recognised on https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=schedule",
+    "Softball: no schedule rows recognised on https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule",
+    "Boys Tennis: no schedule rows recognised on https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=schedule",
+    "Boys Tennis: MaxPreps skipped (season could not be confirmed)",
+    "Boys Track and Field: no schedule rows recognised on https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
+    "Boys Track and Field: MaxPreps skipped (season could not be confirmed)",
+    "Girls Track and Field: no schedule rows recognised on https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
+    "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
+  ],
+  "health": {
+    "pagesFailed": 17,
+    "failures": [
+      {
+        "url": "https://nordoniaknightsathletics.org/",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/teams",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/events",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.athletic.net/team/7875/track-and-field-outdoor/2027",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.athletic.net/team/7875/track-and-field-indoor/2027",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/schedule/",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/girls/schedule/",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/schedule/",
+        "error": "HTTP 404"
+      }
+    ],
+    "eventsCalendarEntries": 0,
+    "menuLinksFound": {
+      "primary": 0,
+      "digital": 84,
+      "primaryTeamPages": 0
+    },
+    "sportsWithSchedule": 12,
+    "sportsWithRoster": 5,
+    "sportsWithStaff": 12,
+    "totalSports": 25
+  },
+  "source": "Nordonia Knights Athletics + digital sports site (primary); Nordonia Track & Field site, Athletic.net, MaxPreps, JoeEitel.com (cross-checked)",
   "sports": [
     {
       "name": "Football",
-      "events": [],
-      "roster": [],
-      "staff": [],
+      "events": [
+        {
+          "isoDate": "2026-08-21",
+          "dateLabel": "Fri Aug 21, 2026",
+          "time": "7:00 PM",
+          "opponent": "St. Vincent-St. Mary",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 49-7",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-08-21"
+        },
+        {
+          "isoDate": "2026-08-28",
+          "dateLabel": "Fri Aug 28, 2026",
+          "time": "7:00 PM",
+          "opponent": "East",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 46-12",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-08-28"
+        },
+        {
+          "isoDate": "2026-09-04",
+          "dateLabel": "Fri Sep 4, 2026",
+          "time": "7:00 PM",
+          "opponent": "Villa Angela-St. Joseph",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 41-39",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-09-04"
+        },
+        {
+          "isoDate": "2026-09-11",
+          "dateLabel": "Fri Sep 11, 2026",
+          "time": "7:00 PM",
+          "opponent": "Highland",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 21-23",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-09-11"
+        },
+        {
+          "isoDate": "2026-09-18",
+          "dateLabel": "Fri Sep 18, 2026",
+          "time": "7:00 PM",
+          "opponent": "Hudson",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 23-9",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-09-18"
+        },
+        {
+          "isoDate": "2026-09-25",
+          "dateLabel": "Fri Sep 25, 2026",
+          "time": "7:00 PM",
+          "opponent": "North Royalton",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 34-25",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-09-25"
+        },
+        {
+          "isoDate": "2026-10-02",
+          "dateLabel": "Fri Oct 2, 2026",
+          "time": "7:00 PM",
+          "opponent": "Solon",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 44-14",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-10-02"
+        },
+        {
+          "isoDate": "2026-10-09",
+          "dateLabel": "Fri Oct 9, 2026",
+          "time": "7:00 PM",
+          "opponent": "Stow-Munroe Falls",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 45-14",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-10-09"
+        },
+        {
+          "isoDate": "2026-10-16",
+          "dateLabel": "Fri Oct 16, 2026",
+          "time": "07:00 PM",
+          "opponent": "Alerts 0",
+          "home": false,
+          "venue": "NORDONIA HIGH SCHOOL",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule",
+          "sourceName": "Nordonia Athletics",
+          "level": "",
+          "meet": false,
+          "sources": [
+            "Nordonia Athletics"
+          ],
+          "id": "football-2026-10-16"
+        },
+        {
+          "isoDate": "2026-10-16",
+          "dateLabel": "Fri Oct 16, 2026",
+          "time": "7:00 PM",
+          "opponent": "Medina",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 38-13",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-10-16-2"
+        },
+        {
+          "isoDate": "2026-10-23",
+          "dateLabel": "Fri Oct 23, 2026",
+          "time": "7:00 PM",
+          "opponent": "Wadsworth",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 42-33",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-10-23"
+        },
+        {
+          "isoDate": "2026-11-06",
+          "dateLabel": "Fri Nov 6, 2026",
+          "time": "7:00 PM",
+          "opponent": "North",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 37-21",
+          "directionsUrl": "",
+          "streamUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-11-06"
+        },
+        {
+          "isoDate": "2026-11-13",
+          "dateLabel": "Fri Nov 13, 2026",
+          "time": "7:00 PM",
+          "opponent": "Walsh Jesuit",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 23-21",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-11-13"
+        },
+        {
+          "isoDate": "2026-11-20",
+          "dateLabel": "Fri Nov 20, 2026",
+          "time": "7:00 PM",
+          "opponent": "Highland",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 35-28",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-11-20"
+        },
+        {
+          "isoDate": "2026-11-27",
+          "dateLabel": "Fri Nov 27, 2026",
+          "time": "7:00 PM",
+          "opponent": "Bishop Watterson",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 6-48",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps",
+            "JoeEitel.com"
+          ],
+          "id": "football-2026-11-27"
+        }
+      ],
+      "roster": [
+        {
+          "number": "0",
+          "name": "Karsen Fisher\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "1",
+          "name": "Jourdan Rox-bell",
+          "position": ""
+        },
+        {
+          "number": "2",
+          "name": "Cj Mayes\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "3",
+          "name": "Jamiere Davis\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "4",
+          "name": "Brock Barwidi",
+          "position": ""
+        },
+        {
+          "number": "5",
+          "name": "John Koran",
+          "position": ""
+        },
+        {
+          "number": "6",
+          "name": "Connor Purcell",
+          "position": ""
+        },
+        {
+          "number": "7",
+          "name": "Dominick Jackson\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "8",
+          "name": "Shawn Zivkovich",
+          "position": ""
+        },
+        {
+          "number": "9",
+          "name": "Grant Kaminski\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "10",
+          "name": "Jack Dougherty",
+          "position": ""
+        },
+        {
+          "number": "11",
+          "name": "Steven Fakult\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "12",
+          "name": "Collin Atha\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "13",
+          "name": "Jamison Elerick",
+          "position": ""
+        },
+        {
+          "number": "14",
+          "name": "Lenny Stanley\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "15",
+          "name": "Alvin Kamda",
+          "position": ""
+        },
+        {
+          "number": "16",
+          "name": "Brady Arbutina\nClaimed profile",
+          "position": "QB"
+        },
+        {
+          "number": "17",
+          "name": "Braylen Alexander",
+          "position": ""
+        },
+        {
+          "number": "18",
+          "name": "Jaden Wonsick",
+          "position": ""
+        },
+        {
+          "number": "19",
+          "name": "Brayden Tufts\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "20",
+          "name": "Luke Roth",
+          "position": ""
+        },
+        {
+          "number": "21",
+          "name": "Brayden Myers\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "22",
+          "name": "Trent Foster",
+          "position": ""
+        },
+        {
+          "number": "23",
+          "name": "Mikey Poulin",
+          "position": ""
+        },
+        {
+          "number": "24",
+          "name": "Mason Mitschke",
+          "position": ""
+        },
+        {
+          "number": "25",
+          "name": "Bronson Green",
+          "position": ""
+        },
+        {
+          "number": "26",
+          "name": "Nathan Scott",
+          "position": ""
+        },
+        {
+          "number": "27",
+          "name": "Isaiah Penn",
+          "position": ""
+        },
+        {
+          "number": "28",
+          "name": "Asa Kellum\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "29",
+          "name": "Tommy Senko",
+          "position": ""
+        },
+        {
+          "number": "30",
+          "name": "Tanner Norwood",
+          "position": ""
+        },
+        {
+          "number": "31",
+          "name": "Donovan Sitter",
+          "position": ""
+        },
+        {
+          "number": "32",
+          "name": "Mason Hoon\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "33",
+          "name": "Austin Valentine\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "34",
+          "name": "Thomas Estergall\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "35",
+          "name": "Liam McCoy",
+          "position": ""
+        },
+        {
+          "number": "36",
+          "name": "Eli Joyner",
+          "position": ""
+        },
+        {
+          "number": "38",
+          "name": "Jackson Neal\nClaimed profile",
+          "position": "K"
+        },
+        {
+          "number": "39",
+          "name": "Jack Cunningham",
+          "position": "K"
+        },
+        {
+          "number": "41",
+          "name": "Ayden King\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "42",
+          "name": "Owen Schumann",
+          "position": ""
+        },
+        {
+          "number": "43",
+          "name": "Carmine Germano",
+          "position": ""
+        },
+        {
+          "number": "44",
+          "name": "RJ McIntosh",
+          "position": ""
+        },
+        {
+          "number": "50",
+          "name": "Brayden Goscinski",
+          "position": ""
+        },
+        {
+          "number": "51",
+          "name": "Mario Campbell\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "52",
+          "name": "Mason Farrell\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "55",
+          "name": "Landon Benton\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "56",
+          "name": "Carl Ogle\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "57",
+          "name": "Adam Ralls",
+          "position": ""
+        },
+        {
+          "number": "58",
+          "name": "Kaven Savior",
+          "position": ""
+        },
+        {
+          "number": "59",
+          "name": "Lorne Conyers\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "60",
+          "name": "Lee Stewart",
+          "position": ""
+        },
+        {
+          "number": "62",
+          "name": "Judah Buxton",
+          "position": ""
+        },
+        {
+          "number": "63",
+          "name": "Jacob Kasmer",
+          "position": ""
+        },
+        {
+          "number": "65",
+          "name": "Logan Schmid",
+          "position": ""
+        },
+        {
+          "number": "67",
+          "name": "Ethan Kunz",
+          "position": ""
+        },
+        {
+          "number": "70",
+          "name": "Carter Lewis",
+          "position": ""
+        },
+        {
+          "number": "71",
+          "name": "Joey Kormos\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "72",
+          "name": "Luke Williams\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "73",
+          "name": "Zander Hunker\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "74",
+          "name": "Dom Schiavone",
+          "position": ""
+        },
+        {
+          "number": "77",
+          "name": "Tim Moore",
+          "position": ""
+        },
+        {
+          "number": "80",
+          "name": "Denetti Moore\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "81",
+          "name": "Josh Roman",
+          "position": ""
+        },
+        {
+          "number": "83",
+          "name": "Avery Sanders\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "84",
+          "name": "Chantz Owens\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "87",
+          "name": "Luke Nowak",
+          "position": ""
+        },
+        {
+          "number": "89",
+          "name": "Cameron Brannan\nClaimed profile",
+          "position": "WR"
+        },
+        {
+          "number": "99",
+          "name": "Dexter Bugno\nClaimed profile",
+          "position": ""
+        }
+      ],
+      "staff": [
+        {
+          "name": "Scott Barwidi",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Tyler Aiken",
+          "role": "Head Coach"
+        }
+      ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
-        "roster": "Not yet publicly retrieved",
-        "staff": "Not yet publicly retrieved"
+        "schedule": "15 2026-27 events from MaxPreps + JoeEitel.com + Nordonia Athletics",
+        "roster": "Retrieved from MaxPreps",
+        "staff": "Retrieved from public pages"
       }
     },
     {
@@ -40,23 +814,28 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
@@ -68,81 +847,1086 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/girls/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/girls/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
     },
     {
       "name": "Boys Soccer",
-      "events": [],
-      "roster": [],
-      "staff": [],
+      "events": [
+        {
+          "isoDate": "2026-08-18",
+          "dateLabel": "Tue Aug 18, 2026",
+          "time": "7:00 PM",
+          "opponent": "Stow-Munroe Falls",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 1-4",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-08-18"
+        },
+        {
+          "isoDate": "2026-08-25",
+          "dateLabel": "Tue Aug 25, 2026",
+          "time": "7:15 PM",
+          "opponent": "Barberton",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 1-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-08-25"
+        },
+        {
+          "isoDate": "2026-08-27",
+          "dateLabel": "Thu Aug 27, 2026",
+          "time": "7:00 PM",
+          "opponent": "Chardon",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 2-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-08-27"
+        },
+        {
+          "isoDate": "2026-09-01",
+          "dateLabel": "Tue Sep 1, 2026",
+          "time": "7:00 PM",
+          "opponent": "Kenston",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-09-01"
+        },
+        {
+          "isoDate": "2026-09-08",
+          "dateLabel": "Tue Sep 8, 2026",
+          "time": "7:00 PM",
+          "opponent": "Mayfield",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 1-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-09-08"
+        },
+        {
+          "isoDate": "2026-09-10",
+          "dateLabel": "Thu Sep 10, 2026",
+          "time": "7:00 PM",
+          "opponent": "Lake",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 2-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-09-10"
+        },
+        {
+          "isoDate": "2026-09-15",
+          "dateLabel": "Tue Sep 15, 2026",
+          "time": "7:00 PM",
+          "opponent": "Copley",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 1-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-09-15"
+        },
+        {
+          "isoDate": "2026-09-17",
+          "dateLabel": "Thu Sep 17, 2026",
+          "time": "7:00 PM",
+          "opponent": "Geneva",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-09-17"
+        },
+        {
+          "isoDate": "2026-09-22",
+          "dateLabel": "Tue Sep 22, 2026",
+          "time": "7:00 PM",
+          "opponent": "Aurora",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 2-3",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-09-22"
+        },
+        {
+          "isoDate": "2026-09-24",
+          "dateLabel": "Thu Sep 24, 2026",
+          "time": "7:00 PM",
+          "opponent": "St. Vincent-St. Mary",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 2-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-09-24"
+        },
+        {
+          "isoDate": "2026-09-29",
+          "dateLabel": "Tue Sep 29, 2026",
+          "time": "7:00 PM",
+          "opponent": "Twinsburg",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-09-29"
+        },
+        {
+          "isoDate": "2026-10-01",
+          "dateLabel": "Thu Oct 1, 2026",
+          "time": "7:00 PM",
+          "opponent": "Alliance",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "T 1-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-10-01"
+        },
+        {
+          "isoDate": "2026-10-03",
+          "dateLabel": "Sat Oct 3, 2026",
+          "time": "5:00 PM",
+          "opponent": "Marlington",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-5",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-10-03"
+        },
+        {
+          "isoDate": "2026-10-06",
+          "dateLabel": "Tue Oct 6, 2026",
+          "time": "7:30 PM",
+          "opponent": "Revere",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 1-5",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-10-06"
+        },
+        {
+          "isoDate": "2026-10-10",
+          "dateLabel": "Sat Oct 10, 2026",
+          "time": "12:00 PM",
+          "opponent": "Louisville",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "T 3-3",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-10-10"
+        },
+        {
+          "isoDate": "2026-10-12",
+          "dateLabel": "Mon Oct 12, 2026",
+          "time": "6:00 PM",
+          "opponent": "Ellet",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 8-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-10-12"
+        },
+        {
+          "isoDate": "2026-10-17",
+          "dateLabel": "Sat Oct 17, 2026",
+          "time": "3:00 PM",
+          "opponent": "Wadsworth",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-7",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-10-17"
+        },
+        {
+          "isoDate": "2026-10-24",
+          "dateLabel": "Sat Oct 24, 2026",
+          "time": "1:00 PM",
+          "opponent": "Norton",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-10-24"
+        },
+        {
+          "isoDate": "2026-10-29",
+          "dateLabel": "Thu Oct 29, 2026",
+          "time": "7:00 PM",
+          "opponent": "Avon Lake",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 1-9",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-soccer-2026-10-29"
+        }
+      ],
+      "roster": [
+        {
+          "number": "2",
+          "name": "Ferris Mathlouthi",
+          "position": ""
+        },
+        {
+          "number": "3",
+          "name": "Maxwell Wolf",
+          "position": ""
+        },
+        {
+          "number": "4",
+          "name": "Declan Rafferty",
+          "position": ""
+        },
+        {
+          "number": "5",
+          "name": "Giordano Osorio Alarcon",
+          "position": ""
+        },
+        {
+          "number": "6",
+          "name": "Jason Szugye",
+          "position": ""
+        },
+        {
+          "number": "7",
+          "name": "Miles Hackim",
+          "position": ""
+        },
+        {
+          "number": "8",
+          "name": "Jaxson Francis",
+          "position": ""
+        },
+        {
+          "number": "9",
+          "name": "Cristian Hernandez-Lopez",
+          "position": ""
+        },
+        {
+          "number": "10",
+          "name": "Michael Washington\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "11",
+          "name": "Luke Doyle",
+          "position": ""
+        },
+        {
+          "number": "13",
+          "name": "Daniel Plysyuk",
+          "position": ""
+        },
+        {
+          "number": "14",
+          "name": "Kacey Lonyangapuo",
+          "position": ""
+        },
+        {
+          "number": "15",
+          "name": "Maynor Yanez Romero",
+          "position": ""
+        },
+        {
+          "number": "16",
+          "name": "Advik Balijagudem",
+          "position": ""
+        },
+        {
+          "number": "19",
+          "name": "Alan Hernandez-Lopez",
+          "position": ""
+        },
+        {
+          "number": "20",
+          "name": "Liam McGreevy\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "21",
+          "name": "Mason Vnuk\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "22",
+          "name": "Austin Agra",
+          "position": ""
+        },
+        {
+          "number": "25",
+          "name": "Rylan Kilberg",
+          "position": ""
+        },
+        {
+          "number": "26",
+          "name": "Hayden Krysinski",
+          "position": ""
+        },
+        {
+          "number": "27",
+          "name": "Owen McRitchie",
+          "position": ""
+        },
+        {
+          "number": "27",
+          "name": "Owen McRitchie",
+          "position": ""
+        },
+        {
+          "number": "29",
+          "name": "Jerry Sama",
+          "position": ""
+        },
+        {
+          "number": "29",
+          "name": "Jerry Sama",
+          "position": ""
+        },
+        {
+          "number": "30",
+          "name": "Brandon Hernandez-Lopez",
+          "position": ""
+        },
+        {
+          "number": "30",
+          "name": "Brandon Hernandez-Lopez",
+          "position": ""
+        },
+        {
+          "number": "34",
+          "name": "Luke Miles",
+          "position": ""
+        },
+        {
+          "number": "34",
+          "name": "Luke Miles",
+          "position": ""
+        },
+        {
+          "number": "37",
+          "name": "Caleab Mullings",
+          "position": ""
+        },
+        {
+          "number": "37",
+          "name": "Caleab Mullings",
+          "position": ""
+        },
+        {
+          "number": "38",
+          "name": "Soren Sahota",
+          "position": ""
+        },
+        {
+          "number": "38",
+          "name": "Soren Sahota",
+          "position": ""
+        }
+      ],
+      "staff": [
+        {
+          "name": "Anthony DEgidio",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Chris WHILE",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Connor Kaminicki",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Damon Smith",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Steve Toth",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "William McGreevy",
+          "role": "Head Coach"
+        }
+      ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
-        "roster": "Not yet publicly retrieved",
-        "staff": "Not yet publicly retrieved"
+        "schedule": "19 2026-27 events from MaxPreps",
+        "roster": "Retrieved from MaxPreps",
+        "staff": "Retrieved from public pages"
       }
     },
     {
       "name": "Girls Soccer",
-      "events": [],
-      "roster": [],
-      "staff": [],
+      "events": [
+        {
+          "isoDate": "2026-08-14",
+          "dateLabel": "Fri Aug 14, 2026",
+          "time": "7:00 PM",
+          "opponent": "Lake",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 1-3",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-08-14"
+        },
+        {
+          "isoDate": "2026-08-19",
+          "dateLabel": "Wed Aug 19, 2026",
+          "time": "7:00 PM",
+          "opponent": "Berea-Midpark",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-08-19"
+        },
+        {
+          "isoDate": "2026-08-26",
+          "dateLabel": "Wed Aug 26, 2026",
+          "time": "7:00 PM",
+          "opponent": "Barberton",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 5-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-08-26"
+        },
+        {
+          "isoDate": "2026-08-29",
+          "dateLabel": "Sat Aug 29, 2026",
+          "time": "2:00 PM",
+          "opponent": "Harding",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 6-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-08-29"
+        },
+        {
+          "isoDate": "2026-09-02",
+          "dateLabel": "Wed Sep 2, 2026",
+          "time": "6:45 PM",
+          "opponent": "Kenston",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-09-02"
+        },
+        {
+          "isoDate": "2026-09-05",
+          "dateLabel": "Sat Sep 5, 2026",
+          "time": "3:00 PM",
+          "opponent": "Hoover",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "T 0-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-09-05"
+        },
+        {
+          "isoDate": "2026-09-09",
+          "dateLabel": "Wed Sep 9, 2026",
+          "time": "7:00 PM",
+          "opponent": "Mayfield",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "T 0-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-09-09"
+        },
+        {
+          "isoDate": "2026-09-16",
+          "dateLabel": "Wed Sep 16, 2026",
+          "time": "7:00 PM",
+          "opponent": "Copley",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-09-16"
+        },
+        {
+          "isoDate": "2026-09-23",
+          "dateLabel": "Wed Sep 23, 2026",
+          "time": "7:00 PM",
+          "opponent": "Aurora",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-3",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-09-23"
+        },
+        {
+          "isoDate": "2026-09-26",
+          "dateLabel": "Sat Sep 26, 2026",
+          "time": "10:00 AM",
+          "opponent": "Shaker Heights",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 2-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-09-26"
+        },
+        {
+          "isoDate": "2026-09-30",
+          "dateLabel": "Wed Sep 30, 2026",
+          "time": "7:00 PM",
+          "opponent": "Twinsburg",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-09-30"
+        },
+        {
+          "isoDate": "2026-10-07",
+          "dateLabel": "Wed Oct 7, 2026",
+          "time": "7:00 PM",
+          "opponent": "Revere",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-10-07"
+        },
+        {
+          "isoDate": "2026-10-10",
+          "dateLabel": "Sat Oct 10, 2026",
+          "time": "3:00 PM",
+          "opponent": "Ashland",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 1-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-10-10"
+        },
+        {
+          "isoDate": "2026-10-14",
+          "dateLabel": "Wed Oct 14, 2026",
+          "time": "6:00 PM",
+          "opponent": "Perry",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-10-14"
+        },
+        {
+          "isoDate": "2026-10-17",
+          "dateLabel": "Sat Oct 17, 2026",
+          "time": "6:30 PM",
+          "opponent": "Green",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-10-17"
+        },
+        {
+          "isoDate": "2026-10-27",
+          "dateLabel": "Tue Oct 27, 2026",
+          "time": "7:00 PM",
+          "opponent": "CVCA",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-soccer-2026-10-27"
+        }
+      ],
+      "roster": [
+        {
+          "number": "1",
+          "name": "Mila Hoffman",
+          "position": ""
+        },
+        {
+          "number": "01",
+          "name": "Rebekah Fakult",
+          "position": ""
+        },
+        {
+          "number": "2",
+          "name": "Alex Giovinozzo",
+          "position": "D"
+        },
+        {
+          "number": "3",
+          "name": "Eve Mcbride",
+          "position": ""
+        },
+        {
+          "number": "4",
+          "name": "Lilly Garey\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "5",
+          "name": "Kennedy Ninham",
+          "position": ""
+        },
+        {
+          "number": "6",
+          "name": "Kylie Kovach",
+          "position": ""
+        },
+        {
+          "number": "7",
+          "name": "Maggie Hanson",
+          "position": "D"
+        },
+        {
+          "number": "8",
+          "name": "Brynley Henn\nClaimed profile",
+          "position": "D"
+        },
+        {
+          "number": "10",
+          "name": "Alexis Werden",
+          "position": ""
+        },
+        {
+          "number": "11",
+          "name": "Ashley Cermak",
+          "position": ""
+        },
+        {
+          "number": "12",
+          "name": "Leah Garey",
+          "position": ""
+        },
+        {
+          "number": "13",
+          "name": "Mallory Larrick",
+          "position": ""
+        },
+        {
+          "number": "15",
+          "name": "Iris Blake",
+          "position": ""
+        },
+        {
+          "number": "16",
+          "name": "Makenna Cernanec",
+          "position": "D"
+        },
+        {
+          "number": "17",
+          "name": "Lauren Cernanec\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "18",
+          "name": "Jenna Soltis\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "19",
+          "name": "Sabrina Nanne",
+          "position": ""
+        },
+        {
+          "number": "20",
+          "name": "Scarlet Blake",
+          "position": ""
+        },
+        {
+          "number": "22",
+          "name": "Alice Lambert",
+          "position": ""
+        },
+        {
+          "number": "23",
+          "name": "Lilly McGowan\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "23",
+          "name": "Jana Afify",
+          "position": ""
+        },
+        {
+          "number": "24",
+          "name": "Marissa Krawczynszyn",
+          "position": ""
+        }
+      ],
+      "staff": [
+        {
+          "name": "Noelle Dubnicka",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Erin Dossa",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Brian Dossa",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Ryan Sweeney",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Roster last updated on Oct 10, 2026 @ 3:36pm (GMT)",
+          "role": "Head Coach"
+        }
+      ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
-        "roster": "Not yet publicly retrieved",
-        "staff": "Not yet publicly retrieved"
+        "schedule": "16 2026-27 events from MaxPreps",
+        "roster": "Retrieved from MaxPreps",
+        "staff": "Retrieved from public pages"
       }
     },
     {
@@ -154,21 +1938,26 @@
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
         "about": "https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
-        "roster": "https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
-        "staff": "https://52306.digitalsports.com/",
+        "roster": "https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
@@ -182,21 +1971,26 @@
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
         "about": "https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
-        "roster": "https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
-        "staff": "https://52306.digitalsports.com/",
+        "roster": "https://52306.digitalsports.com/team/girls-golf/?level_id=2&season_id=3&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/girls/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/girls-golf/?level_id=2&season_id=3&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/girls/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
@@ -208,135 +2002,1699 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/girls/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/girls/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
     },
     {
       "name": "Girls Volleyball",
-      "events": [],
-      "roster": [],
-      "staff": [],
+      "events": [
+        {
+          "isoDate": "2026-08-18",
+          "dateLabel": "Tue Aug 18, 2026",
+          "time": "6:30 PM",
+          "opponent": "Walsh Jesuit",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-3",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-08-18"
+        },
+        {
+          "isoDate": "2026-08-20",
+          "dateLabel": "Thu Aug 20, 2026",
+          "time": "6:30 PM",
+          "opponent": "Beaumont",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-08-20"
+        },
+        {
+          "isoDate": "2026-08-25",
+          "dateLabel": "Tue Aug 25, 2026",
+          "time": "7:00 PM",
+          "opponent": "Barberton",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-08-25"
+        },
+        {
+          "isoDate": "2026-08-27",
+          "dateLabel": "Thu Aug 27, 2026",
+          "time": "6:30 PM",
+          "opponent": "Kenston",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-08-27"
+        },
+        {
+          "isoDate": "2026-08-29",
+          "dateLabel": "Sat Aug 29, 2026",
+          "time": "11:30 AM",
+          "opponent": "Austintown-Fitch",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 2-3",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-08-29"
+        },
+        {
+          "isoDate": "2026-09-01",
+          "dateLabel": "Tue Sep 1, 2026",
+          "time": "6:30 PM",
+          "opponent": "Mayfield",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-09-01"
+        },
+        {
+          "isoDate": "2026-09-03",
+          "dateLabel": "Thu Sep 3, 2026",
+          "time": "6:30 PM",
+          "opponent": "Copley",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-09-03"
+        },
+        {
+          "isoDate": "2026-09-08",
+          "dateLabel": "Tue Sep 8, 2026",
+          "time": "7:00 PM",
+          "opponent": "Aurora",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 2-3",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-09-08"
+        },
+        {
+          "isoDate": "2026-09-09",
+          "dateLabel": "Wed Sep 9, 2026",
+          "time": "6:30 PM",
+          "opponent": "Twinsburg",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-09-09"
+        },
+        {
+          "isoDate": "2026-09-15",
+          "dateLabel": "Tue Sep 15, 2026",
+          "time": "6:30 PM",
+          "opponent": "Revere",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-09-15"
+        },
+        {
+          "isoDate": "2026-09-17",
+          "dateLabel": "Thu Sep 17, 2026",
+          "time": "6:30 PM",
+          "opponent": "Barberton",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-09-17"
+        },
+        {
+          "isoDate": "2026-09-22",
+          "dateLabel": "Tue Sep 22, 2026",
+          "time": "6:30 PM",
+          "opponent": "Kenston",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-09-22"
+        },
+        {
+          "isoDate": "2026-09-24",
+          "dateLabel": "Thu Sep 24, 2026",
+          "time": "6:30 PM",
+          "opponent": "Mayfield",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-09-24"
+        },
+        {
+          "isoDate": "2026-09-29",
+          "dateLabel": "Tue Sep 29, 2026",
+          "time": "7:00 PM",
+          "opponent": "Copley",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-09-29"
+        },
+        {
+          "isoDate": "2026-10-01",
+          "dateLabel": "Thu Oct 1, 2026",
+          "time": "6:30 PM",
+          "opponent": "Aurora",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 1-3",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-10-01"
+        },
+        {
+          "isoDate": "2026-10-03",
+          "dateLabel": "Sat Oct 3, 2026",
+          "time": "10:00 AM",
+          "opponent": "Hudson",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-10-03"
+        },
+        {
+          "isoDate": "2026-10-06",
+          "dateLabel": "Tue Oct 6, 2026",
+          "time": "6:30 PM",
+          "opponent": "Twinsburg",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-10-06"
+        },
+        {
+          "isoDate": "2026-10-07",
+          "dateLabel": "Wed Oct 7, 2026",
+          "time": "7:00 PM",
+          "opponent": "Revere",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-10-07"
+        },
+        {
+          "isoDate": "2026-10-10",
+          "dateLabel": "Sat Oct 10, 2026",
+          "time": "10:00 AM",
+          "opponent": "CVCA",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-10-10"
+        },
+        {
+          "isoDate": "2026-10-13",
+          "dateLabel": "Tue Oct 13, 2026",
+          "time": "06:30 PM",
+          "opponent": "Alerts 0",
+          "home": false,
+          "venue": "NORDONIA HIGH SCHOOL",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=schedule",
+          "sourceName": "Nordonia Athletics",
+          "level": "",
+          "meet": false,
+          "sources": [
+            "Nordonia Athletics"
+          ],
+          "id": "girls-volleyball-2026-10-13"
+        },
+        {
+          "isoDate": "2026-10-13",
+          "dateLabel": "Tue Oct 13, 2026",
+          "time": "6:30 PM",
+          "opponent": "Medina",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-10-13-2"
+        },
+        {
+          "isoDate": "2026-10-14",
+          "dateLabel": "Wed Oct 14, 2026",
+          "time": "6:30 PM",
+          "opponent": "Lakewood",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-10-14"
+        },
+        {
+          "isoDate": "2026-10-17",
+          "dateLabel": "Sat Oct 17, 2026",
+          "time": "12:00 PM",
+          "opponent": "Holy Name",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 0-3",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-10-17"
+        },
+        {
+          "isoDate": "2026-10-26",
+          "dateLabel": "Mon Oct 26, 2026",
+          "time": "7:00 PM",
+          "opponent": "Normandy",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-10-26"
+        },
+        {
+          "isoDate": "2026-10-28",
+          "dateLabel": "Wed Oct 28, 2026",
+          "time": "7:00 PM",
+          "opponent": "Hoover",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 2-3",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-volleyball-2026-10-28"
+        }
+      ],
+      "roster": [
+        {
+          "number": "1",
+          "name": "Maddy Bollas\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "2",
+          "name": "Olivia Blaze",
+          "position": ""
+        },
+        {
+          "number": "4",
+          "name": "Ava Chuppa\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "7",
+          "name": "Tatum Hameed\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "8",
+          "name": "Addison Lefeld\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "9",
+          "name": "Allie Walters",
+          "position": ""
+        },
+        {
+          "number": "12",
+          "name": "Aleah Sopata\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "13",
+          "name": "Nina Koehnle",
+          "position": ""
+        },
+        {
+          "number": "18",
+          "name": "Jules Ebert\nClaimed profile",
+          "position": "S"
+        },
+        {
+          "number": "20",
+          "name": "Delaney Simpson",
+          "position": ""
+        },
+        {
+          "number": "22",
+          "name": "Mya Gruber",
+          "position": ""
+        },
+        {
+          "number": "24",
+          "name": "Kori Borden",
+          "position": ""
+        },
+        {
+          "number": "26",
+          "name": "Zoey Deak",
+          "position": "S"
+        },
+        {
+          "number": "40",
+          "name": "Camryn Johnson",
+          "position": ""
+        }
+      ],
+      "staff": [
+        {
+          "name": "Melissa McClelland",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Mya Sopata",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Elle Barwidi",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Andrea Maldonado",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Erick Sopata",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Roster last updated on Oct 30, 2026 @ 4:04pm (GMT)",
+          "role": "Head Coach"
+        }
+      ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
-        "roster": "Not yet publicly retrieved",
-        "staff": "Not yet publicly retrieved"
+        "schedule": "25 2026-27 events from MaxPreps + Nordonia Athletics",
+        "roster": "Retrieved from MaxPreps",
+        "staff": "Retrieved from public pages"
       }
     },
     {
       "name": "Boys Basketball",
-      "events": [],
+      "events": [
+        {
+          "isoDate": "2026-12-11",
+          "dateLabel": "Fri Dec 11, 2026",
+          "time": "7:00 PM",
+          "opponent": "Gilmour Academy",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2026-12-11"
+        },
+        {
+          "isoDate": "2026-12-15",
+          "dateLabel": "Tue Dec 15, 2026",
+          "time": "7:30 PM",
+          "opponent": "Mayfield",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2026-12-15"
+        },
+        {
+          "isoDate": "2026-12-18",
+          "dateLabel": "Fri Dec 18, 2026",
+          "time": "7:30 PM",
+          "opponent": "Copley",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2026-12-18"
+        },
+        {
+          "isoDate": "2026-12-21",
+          "dateLabel": "Mon Dec 21, 2026",
+          "time": "1:00 PM",
+          "opponent": "North Ridgeville",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2026-12-21"
+        },
+        {
+          "isoDate": "2026-12-22",
+          "dateLabel": "Tue Dec 22, 2026",
+          "time": "7:00 PM",
+          "opponent": "Strongsville",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2026-12-22"
+        },
+        {
+          "isoDate": "2027-01-05",
+          "dateLabel": "Tue Jan 5, 2027",
+          "time": "7:30 PM",
+          "opponent": "Aurora",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-01-05"
+        },
+        {
+          "isoDate": "2027-01-08",
+          "dateLabel": "Fri Jan 8, 2027",
+          "time": "7:30 PM",
+          "opponent": "Twinsburg",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-01-08"
+        },
+        {
+          "isoDate": "2027-01-12",
+          "dateLabel": "Tue Jan 12, 2027",
+          "time": "7:30 PM",
+          "opponent": "Revere",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-01-12"
+        },
+        {
+          "isoDate": "2027-01-15",
+          "dateLabel": "Fri Jan 15, 2027",
+          "time": "7:30 PM",
+          "opponent": "Barberton",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-01-15"
+        },
+        {
+          "isoDate": "2027-01-16",
+          "dateLabel": "Sat Jan 16, 2027",
+          "time": "6:30 PM",
+          "opponent": "Green",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-01-16"
+        },
+        {
+          "isoDate": "2027-01-22",
+          "dateLabel": "Fri Jan 22, 2027",
+          "time": "7:30 PM",
+          "opponent": "Kenston",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-01-22"
+        },
+        {
+          "isoDate": "2027-01-26",
+          "dateLabel": "Tue Jan 26, 2027",
+          "time": "7:30 PM",
+          "opponent": "Steele",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-01-26"
+        },
+        {
+          "isoDate": "2027-01-29",
+          "dateLabel": "Fri Jan 29, 2027",
+          "time": "7:30 PM",
+          "opponent": "Mayfield",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-01-29"
+        },
+        {
+          "isoDate": "2027-02-02",
+          "dateLabel": "Tue Feb 2, 2027",
+          "time": "7:30 PM",
+          "opponent": "Walsh Jesuit",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-02-02"
+        },
+        {
+          "isoDate": "2027-02-05",
+          "dateLabel": "Fri Feb 5, 2027",
+          "time": "7:30 PM",
+          "opponent": "Copley",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-02-05"
+        },
+        {
+          "isoDate": "2027-02-09",
+          "dateLabel": "Tue Feb 9, 2027",
+          "time": "7:30 PM",
+          "opponent": "Aurora",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-02-09"
+        },
+        {
+          "isoDate": "2027-02-12",
+          "dateLabel": "Fri Feb 12, 2027",
+          "time": "7:30 PM",
+          "opponent": "Twinsburg",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-02-12"
+        },
+        {
+          "isoDate": "2027-02-16",
+          "dateLabel": "Tue Feb 16, 2027",
+          "time": "7:30 PM",
+          "opponent": "Revere",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-02-16"
+        },
+        {
+          "isoDate": "2027-02-19",
+          "dateLabel": "Fri Feb 19, 2027",
+          "time": "7:30 PM",
+          "opponent": "Barberton",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-02-19"
+        },
+        {
+          "isoDate": "2027-02-23",
+          "dateLabel": "Tue Feb 23, 2027",
+          "time": "7:30 PM",
+          "opponent": "Archbishop Hoban",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-02-23"
+        },
+        {
+          "isoDate": "2027-02-26",
+          "dateLabel": "Fri Feb 26, 2027",
+          "time": "7:30 PM",
+          "opponent": "Kenston",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-basketball-2027-02-26"
+        }
+      ],
       "roster": [],
-      "staff": [],
+      "staff": [
+        {
+          "name": "Dave Smith",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Tom Jones",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Josh Kain",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Phil Vincent",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Christian Manna",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Connor Chesnut",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Darin Ford",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "All-Time Roster",
+          "role": "Head Coach"
+        }
+      ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "21 2026-27 events from MaxPreps",
         "roster": "Not yet publicly retrieved",
-        "staff": "Not yet publicly retrieved"
+        "staff": "Retrieved from public pages"
       }
     },
     {
       "name": "Girls Basketball",
-      "events": [],
-      "roster": [],
-      "staff": [],
+      "events": [
+        {
+          "isoDate": "2026-11-18",
+          "dateLabel": "Wed Nov 18, 2026",
+          "time": "05:00 PM",
+          "opponent": "Alerts 0",
+          "home": false,
+          "venue": "NORDONIA HIGH SCHOOL",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://52306.digitalsports.com/team/girls-basketball/?level_id=2&season_id=4&ds_menu=schedule",
+          "sourceName": "Nordonia Athletics",
+          "level": "",
+          "meet": false,
+          "sources": [
+            "Nordonia Athletics"
+          ],
+          "id": "girls-basketball-2026-11-18"
+        },
+        {
+          "isoDate": "2026-12-02",
+          "dateLabel": "Wed Dec 2, 2026",
+          "time": "6:45 PM",
+          "opponent": "Green",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2026-12-02"
+        },
+        {
+          "isoDate": "2026-12-05",
+          "dateLabel": "Sat Dec 5, 2026",
+          "time": "1:00 PM",
+          "opponent": "North Ridgeville",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2026-12-05"
+        },
+        {
+          "isoDate": "2026-12-09",
+          "dateLabel": "Wed Dec 9, 2026",
+          "time": "7:00 PM",
+          "opponent": "Barberton",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2026-12-09"
+        },
+        {
+          "isoDate": "2026-12-12",
+          "dateLabel": "Sat Dec 12, 2026",
+          "time": "1:00 PM",
+          "opponent": "Kenston",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2026-12-12"
+        },
+        {
+          "isoDate": "2026-12-16",
+          "dateLabel": "Wed Dec 16, 2026",
+          "time": "7:00 PM",
+          "opponent": "Mayfield",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2026-12-16"
+        },
+        {
+          "isoDate": "2026-12-18",
+          "dateLabel": "Fri Dec 18, 2026",
+          "time": "6:00 PM",
+          "opponent": "Copley",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2026-12-18"
+        },
+        {
+          "isoDate": "2026-12-22",
+          "dateLabel": "Tue Dec 22, 2026",
+          "time": "5:30 PM",
+          "opponent": "Strongsville",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2026-12-22"
+        },
+        {
+          "isoDate": "2026-12-30",
+          "dateLabel": "Wed Dec 30, 2026",
+          "time": "7:00 PM",
+          "opponent": "Jackson",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2026-12-30"
+        },
+        {
+          "isoDate": "2027-01-04",
+          "dateLabel": "Mon Jan 4, 2027",
+          "time": "7:00 PM",
+          "opponent": "Hudson",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-01-04"
+        },
+        {
+          "isoDate": "2027-01-06",
+          "dateLabel": "Wed Jan 6, 2027",
+          "time": "7:00 PM",
+          "opponent": "Aurora",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-01-06"
+        },
+        {
+          "isoDate": "2027-01-09",
+          "dateLabel": "Sat Jan 9, 2027",
+          "time": "1:00 PM",
+          "opponent": "Twinsburg",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-01-09"
+        },
+        {
+          "isoDate": "2027-01-13",
+          "dateLabel": "Wed Jan 13, 2027",
+          "time": "7:00 PM",
+          "opponent": "Revere",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-01-13"
+        },
+        {
+          "isoDate": "2027-01-16",
+          "dateLabel": "Sat Jan 16, 2027",
+          "time": "1:30 PM",
+          "opponent": "GlenOak",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-01-16"
+        },
+        {
+          "isoDate": "2027-01-23",
+          "dateLabel": "Sat Jan 23, 2027",
+          "time": "1:00 PM",
+          "opponent": "Barberton",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-01-23"
+        },
+        {
+          "isoDate": "2027-01-27",
+          "dateLabel": "Wed Jan 27, 2027",
+          "time": "7:00 PM",
+          "opponent": "Kenston",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-01-27"
+        },
+        {
+          "isoDate": "2027-01-30",
+          "dateLabel": "Sat Jan 30, 2027",
+          "time": "1:00 PM",
+          "opponent": "Mayfield",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-01-30"
+        },
+        {
+          "isoDate": "2027-02-03",
+          "dateLabel": "Wed Feb 3, 2027",
+          "time": "7:00 PM",
+          "opponent": "Bay",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-02-03"
+        },
+        {
+          "isoDate": "2027-02-05",
+          "dateLabel": "Fri Feb 5, 2027",
+          "time": "6:00 PM",
+          "opponent": "Copley",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-02-05"
+        },
+        {
+          "isoDate": "2027-02-10",
+          "dateLabel": "Wed Feb 10, 2027",
+          "time": "7:00 PM",
+          "opponent": "Aurora",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-02-10"
+        },
+        {
+          "isoDate": "2027-02-12",
+          "dateLabel": "Fri Feb 12, 2027",
+          "time": "5:45 PM",
+          "opponent": "Twinsburg",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-02-12"
+        },
+        {
+          "isoDate": "2027-02-17",
+          "dateLabel": "Wed Feb 17, 2027",
+          "time": "7:00 PM",
+          "opponent": "Revere",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "girls-basketball-2027-02-17"
+        }
+      ],
+      "roster": [
+        {
+          "number": "1",
+          "name": "Nyla Burns",
+          "position": ""
+        },
+        {
+          "number": "2",
+          "name": "Taylor Morgan",
+          "position": ""
+        },
+        {
+          "number": "3",
+          "name": "Kambry Shirey",
+          "position": ""
+        },
+        {
+          "number": "4",
+          "name": "Olivia Nealon",
+          "position": ""
+        },
+        {
+          "number": "11",
+          "name": "Savaya Woody",
+          "position": ""
+        },
+        {
+          "number": "12",
+          "name": "Nadia Adams",
+          "position": ""
+        },
+        {
+          "number": "13",
+          "name": "Chyanne Williams",
+          "position": ""
+        },
+        {
+          "number": "14",
+          "name": "Mia Hurtuk",
+          "position": ""
+        },
+        {
+          "number": "14",
+          "name": "Haydn Paul\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "21",
+          "name": "Landry Holtz\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "22",
+          "name": "Khai Cole\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "23",
+          "name": "Olive Wilson",
+          "position": ""
+        },
+        {
+          "number": "24",
+          "name": "Lucia Esposito",
+          "position": ""
+        },
+        {
+          "number": "31",
+          "name": "Mycala Perry",
+          "position": ""
+        }
+      ],
+      "staff": [
+        {
+          "name": "David Fisher",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Zach Brown",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Amele Ngwafang",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Ryan Wolfgang",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Roster last updated on Nov 14, 2026 @ 9:32am (GMT)",
+          "role": "Head Coach"
+        }
+      ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/girls-basketball/?level_id=2&season_id=4&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/girls-basketball/?level_id=2&season_id=4&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/girls-basketball/?level_id=2&season_id=4&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/girls-basketball/?level_id=2&season_id=4&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/girls-basketball/?level_id=2&season_id=4&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
-        "roster": "Not yet publicly retrieved",
-        "staff": "Not yet publicly retrieved"
+        "schedule": "22 2026-27 events from Nordonia Athletics + MaxPreps",
+        "roster": "Retrieved from MaxPreps",
+        "staff": "Retrieved from public pages"
       }
     },
     {
       "name": "Boys Bowling",
-      "events": [],
+      "events": [
+        {
+          "isoDate": "2026-12-16",
+          "dateLabel": "Wed Dec 16, 2026",
+          "time": "04:00 PM",
+          "opponent": "Alerts 0",
+          "home": false,
+          "venue": "NORDONIA HIGH SCHOOL",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
+          "sourceName": "Nordonia Athletics",
+          "level": "",
+          "meet": false,
+          "sources": [
+            "Nordonia Athletics"
+          ],
+          "id": "boys-bowling-2026-12-16"
+        }
+      ],
       "roster": [],
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
+        "schedule": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
         "about": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
-        "roster": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
-        "staff": "https://52306.digitalsports.com/",
+        "roster": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "1 2026-27 events from Nordonia Athletics",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
@@ -350,51 +3708,379 @@
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
         "about": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
-        "roster": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
-        "staff": "https://52306.digitalsports.com/",
+        "roster": "https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/girls/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/girls/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
     },
     {
       "name": "Ice Hockey",
-      "events": [],
+      "events": [
+        {
+          "isoDate": "2026-11-13",
+          "dateLabel": "Fri Nov 13, 2026",
+          "time": "8:50 PM",
+          "opponent": "Orange",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 6-3",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2026-11-13"
+        },
+        {
+          "isoDate": "2026-11-15",
+          "dateLabel": "Sun Nov 15, 2026",
+          "time": "7:10 PM",
+          "opponent": "Orange",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 2-4",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2026-11-15"
+        },
+        {
+          "isoDate": "2026-11-27",
+          "dateLabel": "Fri Nov 27, 2026",
+          "time": "1:40 PM",
+          "opponent": "Westlake",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 1-13",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2026-11-27"
+        },
+        {
+          "isoDate": "2026-11-28",
+          "dateLabel": "Sat Nov 28, 2026",
+          "time": "10:30 AM",
+          "opponent": "Chagrin Falls",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 5-9",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2026-11-28"
+        },
+        {
+          "isoDate": "2026-11-28",
+          "dateLabel": "Sat Nov 28, 2026",
+          "time": "4:30 PM",
+          "opponent": "Midview",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 3-11",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2026-11-28-2"
+        },
+        {
+          "isoDate": "2026-12-05",
+          "dateLabel": "Sat Dec 5, 2026",
+          "time": "6:40 PM",
+          "opponent": "Chagrin Falls",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2026-12-05"
+        },
+        {
+          "isoDate": "2026-12-19",
+          "dateLabel": "Sat Dec 19, 2026",
+          "time": "8:50 PM",
+          "opponent": "Orange",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2026-12-19"
+        },
+        {
+          "isoDate": "2026-12-20",
+          "dateLabel": "Sun Dec 20, 2026",
+          "time": "7:10 PM",
+          "opponent": "Brooklyn",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2026-12-20"
+        },
+        {
+          "isoDate": "2026-12-22",
+          "dateLabel": "Tue Dec 22, 2026",
+          "time": "9:00 PM",
+          "opponent": "Normandy",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2026-12-22"
+        },
+        {
+          "isoDate": "2027-01-03",
+          "dateLabel": "Sun Jan 3, 2027",
+          "time": "7:10 PM",
+          "opponent": "Bay",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2027-01-03"
+        },
+        {
+          "isoDate": "2027-01-09",
+          "dateLabel": "Sat Jan 9, 2027",
+          "time": "7:00 PM",
+          "opponent": "Lakewood",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2027-01-09"
+        },
+        {
+          "isoDate": "2027-01-10",
+          "dateLabel": "Sun Jan 10, 2027",
+          "time": "2:40 PM",
+          "opponent": "Bay",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2027-01-10"
+        },
+        {
+          "isoDate": "2027-01-14",
+          "dateLabel": "Thu Jan 14, 2027",
+          "time": "7:30 PM",
+          "opponent": "Brooklyn",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2027-01-14"
+        },
+        {
+          "isoDate": "2027-01-21",
+          "dateLabel": "Thu Jan 21, 2027",
+          "time": "9:00 PM",
+          "opponent": "Normandy",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2027-01-21"
+        },
+        {
+          "isoDate": "2027-01-24",
+          "dateLabel": "Sun Jan 24, 2027",
+          "time": "7:10 PM",
+          "opponent": "Chagrin Falls",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2027-01-24"
+        },
+        {
+          "isoDate": "2027-01-31",
+          "dateLabel": "Sun Jan 31, 2027",
+          "time": "7:10 PM",
+          "opponent": "Lakewood",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "ice-hockey-2027-01-31"
+        }
+      ],
       "roster": [],
-      "staff": [],
+      "staff": [
+        {
+          "name": "Rich Cinalli",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Dominic Cinalli",
+          "role": "Head Coach"
+        },
+        {
+          "name": "All-Time Roster",
+          "role": "Assistant Coach"
+        }
+      ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "16 2026-27 events from MaxPreps",
         "roster": "Not yet publicly retrieved",
-        "staff": "Not yet publicly retrieved"
+        "staff": "Retrieved from public pages"
       }
     },
     {
@@ -406,21 +4092,26 @@
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
         "about": "https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
-        "roster": "https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
-        "staff": "https://52306.digitalsports.com/",
+        "roster": "https://52306.digitalsports.com/team/boys-swimming/?level_id=2&season_id=4&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-swimming/?level_id=2&season_id=4&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
@@ -429,69 +4120,146 @@
       "name": "Girls Swimming",
       "events": [],
       "roster": [],
-      "staff": [],
+      "staff": [
+        {
+          "name": "Glenn Yorkievitz",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Latest Videos",
+          "role": "Head Coach"
+        }
+      ],
       "seasonRecord": null,
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
         "about": "https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
-        "roster": "https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
-        "staff": "https://52306.digitalsports.com/",
-        "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/girls/",
-        "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/girls/schedule/",
-        "digitalSchedule": ""
+        "roster": "https://52306.digitalsports.com/team/girls-swimming/?level_id=2&season_id=4&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming/girls/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming/girls/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming/girls/schedule/",
+        "digitalSchedule": "https://52306.digitalsports.com/team/girls-swimming/?level_id=2&season_id=4&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming/girls/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
-        "staff": "Not yet publicly retrieved"
+        "staff": "Retrieved from public pages"
       }
     },
     {
       "name": "Boys Wrestling",
       "events": [],
       "roster": [],
-      "staff": [],
+      "staff": [
+        {
+          "name": "Jason Walters",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Jason Lara",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Lou Icaboni",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Latest Videos",
+          "role": "Assistant Coach"
+        }
+      ],
       "seasonRecord": null,
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
         "about": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
-        "roster": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
-        "staff": "https://52306.digitalsports.com/",
+        "roster": "https://52306.digitalsports.com/team/boys-wrestling/?level_id=2&season_id=4&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-wrestling/?level_id=2&season_id=4&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
-        "staff": "Not yet publicly retrieved"
+        "staff": "Retrieved from public pages"
       }
     },
     {
       "name": "Girls Wrestling",
-      "events": [],
+      "events": [
+        {
+          "isoDate": "2026-10-14",
+          "dateLabel": "Wed Oct 14, 2026",
+          "time": "",
+          "opponent": "Quick links",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
+          "sourceUrl": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
+          "sourceName": "Nordonia Athletics",
+          "level": "",
+          "meet": false,
+          "sources": [
+            "Nordonia Athletics"
+          ],
+          "id": "girls-wrestling-2026-10-14"
+        },
+        {
+          "isoDate": "2027-01-03",
+          "dateLabel": "Sun Jan 3, 2027",
+          "time": "3:00 PM",
+          "opponent": "Girls Varsity Wrestling",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
+          "sourceName": "Nordonia Athletics",
+          "level": "",
+          "meet": false,
+          "sources": [
+            "Nordonia Athletics"
+          ],
+          "id": "girls-wrestling-2027-01-03"
+        }
+      ],
       "roster": [],
       "staff": [],
       "seasonRecord": null,
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
         "about": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
-        "roster": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
-        "staff": "https://52306.digitalsports.com/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/girls/roster/",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/girls/schedule/",
         "digitalSchedule": ""
@@ -499,12 +4267,17 @@
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/girls/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "2 2026-27 events from Nordonia Athletics",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
@@ -516,81 +4289,263 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=roster",
+        "staff": "https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=roster",
         "maxpreps": "",
         "maxprepsSchedule": "",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=schedule",
           "priority": 1
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
     },
     {
       "name": "Boys Baseball",
-      "events": [],
+      "events": [
+        {
+          "isoDate": "2027-03-27",
+          "dateLabel": "Sat Mar 27, 2027",
+          "time": "12:00 PM",
+          "opponent": "BBHHS",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/baseball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-baseball-2027-03-27"
+        }
+      ],
       "roster": [],
-      "staff": [],
+      "staff": [
+        {
+          "name": "Patrick Riley",
+          "role": "Head Coach"
+        },
+        {
+          "name": "All-Time Roster",
+          "role": "Head Coach"
+        }
+      ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/baseball/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/baseball/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/baseball/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/baseball/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "1 2026-27 events from MaxPreps",
         "roster": "Not yet publicly retrieved",
-        "staff": "Not yet publicly retrieved"
+        "staff": "Retrieved from public pages"
       }
     },
     {
       "name": "Softball",
-      "events": [],
+      "events": [
+        {
+          "isoDate": "2027-03-22",
+          "dateLabel": "Mon Mar 22, 2027",
+          "time": "5:00 PM",
+          "opponent": "Barberton",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "softball-2027-03-22"
+        },
+        {
+          "isoDate": "2027-03-25",
+          "dateLabel": "Thu Mar 25, 2027",
+          "time": "5:00 PM",
+          "opponent": "Woodridge",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "softball-2027-03-25"
+        },
+        {
+          "isoDate": "2027-03-27",
+          "dateLabel": "Sat Mar 27, 2027",
+          "time": "11:00 AM",
+          "opponent": "Streetsboro",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "softball-2027-03-27"
+        },
+        {
+          "isoDate": "2027-04-07",
+          "dateLabel": "Wed Apr 7, 2027",
+          "time": "5:00 PM",
+          "opponent": "Revere",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "softball-2027-04-07"
+        },
+        {
+          "isoDate": "2027-04-12",
+          "dateLabel": "Mon Apr 12, 2027",
+          "time": "5:00 PM",
+          "opponent": "Barberton",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "softball-2027-04-12"
+        },
+        {
+          "isoDate": "2027-04-28",
+          "dateLabel": "Wed Apr 28, 2027",
+          "time": "5:00 PM",
+          "opponent": "Revere",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "softball-2027-04-28"
+        },
+        {
+          "isoDate": "2027-04-29",
+          "dateLabel": "Thu Apr 29, 2027",
+          "time": "5:00 PM",
+          "opponent": "Ellet",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "softball-2027-04-29"
+        }
+      ],
       "roster": [],
-      "staff": [],
+      "staff": [
+        {
+          "name": "Sara Andrasik",
+          "role": "Head Coach"
+        },
+        {
+          "name": "All-Time Roster",
+          "role": "Head Coach"
+        }
+      ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "7 2026-27 events from MaxPreps",
         "roster": "Not yet publicly retrieved",
-        "staff": "Not yet publicly retrieved"
+        "staff": "Retrieved from public pages"
       }
     },
     {
@@ -600,53 +4555,235 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
     },
     {
       "name": "Boys Volleyball",
-      "events": [],
+      "events": [
+        {
+          "isoDate": "2027-03-12",
+          "dateLabel": "Fri Mar 12, 2027",
+          "time": "7:00 PM",
+          "opponent": "Louisville",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-volleyball-2027-03-12"
+        },
+        {
+          "isoDate": "2027-03-16",
+          "dateLabel": "Tue Mar 16, 2027",
+          "time": "5:00 PM",
+          "opponent": "Walsh Jesuit",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-volleyball-2027-03-16"
+        },
+        {
+          "isoDate": "2027-03-22",
+          "dateLabel": "Mon Mar 22, 2027",
+          "time": "7:00 PM",
+          "opponent": "Copley",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-volleyball-2027-03-22"
+        },
+        {
+          "isoDate": "2027-04-13",
+          "dateLabel": "Tue Apr 13, 2027",
+          "time": "07:00 PM",
+          "opponent": "Medina Senior",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=schedule",
+          "sourceName": "Nordonia Athletics",
+          "level": "",
+          "meet": false,
+          "sources": [
+            "Nordonia Athletics"
+          ],
+          "id": "boys-volleyball-2027-04-13"
+        },
+        {
+          "isoDate": "2027-04-19",
+          "dateLabel": "Mon Apr 19, 2027",
+          "time": "5:30 PM",
+          "opponent": "Walsh Jesuit",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-volleyball-2027-04-19"
+        },
+        {
+          "isoDate": "2027-04-24",
+          "dateLabel": "Sat Apr 24, 2027",
+          "time": "10:00 AM",
+          "opponent": "Roosevelt",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-volleyball-2027-04-24"
+        },
+        {
+          "isoDate": "2027-04-27",
+          "dateLabel": "Tue Apr 27, 2027",
+          "time": "7:00 PM",
+          "opponent": "Copley",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-volleyball-2027-04-27"
+        },
+        {
+          "isoDate": "2027-05-06",
+          "dateLabel": "Thu May 6, 2027",
+          "time": "07:00 PM",
+          "opponent": "Alerts 0",
+          "home": false,
+          "venue": "NORDONIA HIGH SCHOOL",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=schedule",
+          "sourceName": "Nordonia Athletics",
+          "level": "",
+          "meet": false,
+          "sources": [
+            "Nordonia Athletics"
+          ],
+          "id": "boys-volleyball-2027-05-06"
+        }
+      ],
       "roster": [],
-      "staff": [],
+      "staff": [
+        {
+          "name": "Shawn Bally",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Mary Tatton",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Paul Davis",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "All-Time Roster",
+          "role": "Assistant Coach"
+        }
+      ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "8 2026-27 events from MaxPreps + Nordonia Athletics",
         "roster": "Not yet publicly retrieved",
-        "staff": "Not yet publicly retrieved"
+        "staff": "Retrieved from public pages"
       }
     },
     {
@@ -656,23 +4793,28 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
@@ -684,23 +4826,28 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/",
-        "about": "https://nordoniaknightsathletics.org/",
-        "roster": "https://52306.digitalsports.com/",
-        "staff": "https://52306.digitalsports.com/",
+        "schedule": "https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
+        "about": "https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
+        "roster": "https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=roster",
+        "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/girls/schedule/",
-        "digitalSchedule": ""
+        "digitalSchedule": "https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=schedule"
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/",
+          "url": "https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
           "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/girls/",
+          "priority": 2
         }
       ],
       "dataStatus": {
-        "schedule": "Awaiting first scheduled refresh",
+        "schedule": "No 2026-27 events published yet",
         "roster": "Not yet publicly retrieved",
         "staff": "Not yet publicly retrieved"
       }
@@ -710,25 +4857,25 @@
     {
       "name": "Nordonia Knights Athletics — events calendar",
       "url": "https://nordoniaknightsathletics.org/events",
-      "description": "All-teams events calendar: a major source for upcoming events",
+      "description": "All-teams events calendar: a major source for upcoming events · 0 2026-27 events this refresh",
       "type": "primary"
     },
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information",
+      "description": "Primary official athletics site: schedules and program information · 8 2026-27 events this refresh",
       "type": "primary"
     },
     {
       "name": "Nordonia High School — digital sports site",
       "url": "https://52306.digitalsports.com/",
-      "description": "Official schedules, rosters, news and calendar",
+      "description": "Official schedules, rosters, news and calendar (VantageSportz)",
       "type": "primary"
     },
     {
       "name": "Nordonia Track & Field site",
       "url": "https://sites.google.com/a/nordoniaschools.org/nordonia-track-and-field/home",
-      "description": "Meet-by-meet results for indoor and outdoor track",
+      "description": "Meet-by-meet results for indoor and outdoor track · 0 2026-27 events this refresh",
       "type": "track"
     },
     {
@@ -746,19 +4893,38 @@
     {
       "name": "MileSplit — Nordonia",
       "url": "https://oh.milesplit.com/teams/10158-nordonia",
-      "description": "Cross country and track schedules and results",
+      "description": "Cross country and track schedules and results · 0 2026-27 events this refresh",
       "type": "track"
     },
     {
       "name": "MaxPreps — Nordonia Knights",
       "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/",
-      "description": "Supplemental schedules, results, rosters and staff",
+      "description": "Supplemental schedules, results, rosters and staff · 146 2026-27 events this refresh",
       "type": "supplemental"
+    },
+    {
+      "name": "JoeEitel.com — Ohio HS Football",
+      "url": "https://www.joeeitel.com/hsfoot/",
+      "description": "Football scores cross-check · 14 2026-27 events this refresh",
+      "type": "supplemental"
+    },
+    {
+      "name": "NFHS Network",
+      "url": "https://www.nfhsnetwork.com/",
+      "description": "Live streams and replays when available",
+      "type": "streams"
+    },
+    {
+      "name": "OHSAA",
+      "url": "https://www.ohsaa.org/",
+      "description": "Tournament information",
+      "type": "reference"
     }
   ],
   "notices": [],
   "logoPolicy": {
     "primary": "nordonia-logo.png",
-    "description": "Only the supplied Nordonia Knights logo is used."
-  }
+    "description": "Only the supplied Nordonia Knights logo is used. No generated or substituted school marks."
+  },
+  "refreshNotes": "The scheduled job reads public Nordonia athletics pages. Rosters, staff, results and streams are only shown when a source exposes them. Missing data stays explicitly missing."
 }
