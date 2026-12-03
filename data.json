@@ -1,57 +1,42 @@
 {
-  "updatedAt": "2026-12-03T03:59:34.044Z",
+  "updatedAt": "2026-12-03T06:40:33.228Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
-    "Boys Cross Country: no schedule rows recognised on https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Cross Country: MaxPreps skipped (season could not be confirmed)",
-    "Girls Cross Country: no schedule rows recognised on https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
     "Girls Cross Country: MaxPreps skipped (season could not be confirmed)",
-    "Boys Soccer: no schedule rows recognised on https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule",
-    "Girls Soccer: no schedule rows recognised on https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
-    "Boys Golf: no schedule rows recognised on https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Golf: MaxPreps skipped (season could not be confirmed)",
     "Girls Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
-    "Girls Golf: no schedule rows recognised on https://52306.digitalsports.com/team/girls-golf/?level_id=2&season_id=3&ds_menu=schedule",
     "Girls Golf: MaxPreps skipped (season could not be confirmed)",
-    "Girls Tennis: no schedule rows recognised on https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule",
     "Girls Tennis: MaxPreps skipped (season could not be confirmed)",
-    "Boys Basketball: no schedule rows recognised on https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
     "Boys Bowling: MaxPreps skipped (season could not be confirmed)",
     "Girls Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
-    "Girls Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule",
     "Girls Bowling: MaxPreps skipped (season could not be confirmed)",
-    "Ice Hockey: no schedule rows recognised on https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Swimming: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
-    "Boys Swimming: no schedule rows recognised on https://52306.digitalsports.com/team/boys-swimming/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Swimming: MaxPreps skipped (season could not be confirmed)",
     "Girls Swimming: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
-    "Girls Swimming: no schedule rows recognised on https://52306.digitalsports.com/team/girls-swimming/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Wrestling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
-    "Boys Wrestling: no schedule rows recognised on https://52306.digitalsports.com/team/boys-wrestling/?level_id=2&season_id=4&ds_menu=schedule",
     "Girls Wrestling: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-wrestling",
-    "Indoor Track: no schedule rows recognised on https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=schedule",
-    "Boys Baseball: no schedule rows recognised on https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=schedule",
-    "Softball: no schedule rows recognised on https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule",
-    "Boys Tennis: no schedule rows recognised on https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=schedule",
     "Boys Tennis: MaxPreps skipped (season could not be confirmed)",
-    "Boys Track and Field: no schedule rows recognised on https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
     "Boys Track and Field: MaxPreps skipped (season could not be confirmed)",
-    "Girls Track and Field: no schedule rows recognised on https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 19,
+    "pagesFailed": 20,
     "failures": [
+      {
+        "url": "https://52306.digitalsports.com/",
+        "error": "page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://52306.digitalsports.com/\", waiting until \"domcontentloaded\"\n"
+      },
       {
         "url": "https://nordoniaknightsathletics.org/",
         "error": "HTTP 403"
       },
       {
         "url": "https://nordoniaknightsathletics.org/teams",
-        "error": "HTTP 404"
+        "error": "HTTP 403"
       },
       {
         "url": "https://nordoniaknightsathletics.org/events",
@@ -100,16 +85,12 @@
       {
         "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/girls/schedule/",
         "error": "HTTP 404"
-      },
-      {
-        "url": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
-        "error": "HTTP 403"
       }
     ],
     "eventsCalendarEntries": 0,
     "menuLinksFound": {
       "primary": 0,
-      "digital": 84,
+      "digital": 0,
       "primaryTeamPages": 0
     },
     "sportsWithSchedule": 18,
@@ -782,18 +763,18 @@
       ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/football/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -815,18 +796,18 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -848,18 +829,18 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/girls/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/cross-country/girls/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -1429,18 +1410,18 @@
       ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -1904,18 +1885,18 @@
       ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/soccer/girls/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -2120,11 +2101,11 @@
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
         "about": "https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
-        "roster": "https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=roster",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
@@ -2334,11 +2315,11 @@
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
         "about": "https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
-        "roster": "https://52306.digitalsports.com/team/girls-golf/?level_id=2&season_id=3&ds_menu=roster",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/girls/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/golf/girls/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/girls-golf/?level_id=2&season_id=3&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
@@ -2365,18 +2346,18 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/girls/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/girls/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -2971,18 +2952,18 @@
       ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/girls/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -3496,18 +3477,18 @@
       ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -4060,18 +4041,18 @@
       ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/girls-basketball/?level_id=2&season_id=4&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/girls-basketball/?level_id=2&season_id=4&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/girls-basketball/?level_id=2&season_id=4&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/girls-basketball/?level_id=2&season_id=4&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/girls-basketball/?level_id=2&season_id=4&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -4114,18 +4095,18 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
+        "schedule": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
         "about": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
-        "roster": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=roster",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
           "priority": 1
         },
         {
@@ -4170,11 +4151,11 @@
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
         "about": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
-        "roster": "https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=roster",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/girls/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/girls/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
@@ -4519,18 +4500,18 @@
       ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -4595,11 +4576,11 @@
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
         "about": "https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
-        "roster": "https://52306.digitalsports.com/team/boys-swimming/?level_id=2&season_id=4&ds_menu=roster",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-swimming/?level_id=2&season_id=4&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
@@ -4678,11 +4659,11 @@
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
         "about": "https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
-        "roster": "https://52306.digitalsports.com/team/girls-swimming/?level_id=2&season_id=4&ds_menu=roster",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming/girls/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming/girls/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/girls-swimming/?level_id=2&season_id=4&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
@@ -4749,11 +4730,11 @@
       "links": {
         "schedule": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
         "about": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
-        "roster": "https://52306.digitalsports.com/team/boys-wrestling/?level_id=2&season_id=4&ds_menu=roster",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/wrestling/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-wrestling/?level_id=2&season_id=4&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
@@ -4854,18 +4835,18 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=roster",
-        "staff": "https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://nordoniaknightsathletics.org/",
+        "staff": "https://nordoniaknightsathletics.org/",
         "maxpreps": "",
         "maxprepsSchedule": "",
-        "digitalSchedule": "https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         }
       ],
@@ -4911,18 +4892,18 @@
       ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/baseball/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/baseball/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/baseball/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/baseball/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -5087,18 +5068,18 @@
       ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/softball/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -5120,18 +5101,18 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/tennis/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -5325,18 +5306,18 @@
       ],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -5358,18 +5339,18 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -5391,18 +5372,18 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
-        "about": "https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
-        "roster": "https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=roster",
+        "schedule": "https://nordoniaknightsathletics.org/",
+        "about": "https://nordoniaknightsathletics.org/",
+        "roster": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/girls/roster/",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/girls/staff/",
         "maxpreps": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/girls/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/girls/schedule/",
-        "digitalSchedule": "https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=schedule"
+        "digitalSchedule": ""
       },
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/",
           "priority": 1
         },
         {
@@ -5428,7 +5409,7 @@
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 6 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 0 2026-27 events this refresh",
       "type": "primary"
     },
     {
@@ -5486,15 +5467,7 @@
       "type": "reference"
     }
   ],
-  "notices": [
-    {
-      "type": "status-change",
-      "sport": "Girls Basketball",
-      "eventId": "girls-basketball-2026-12-02",
-      "message": "Girls Basketball: Green status changed from Scheduled to Final",
-      "date": "Wed Dec 2, 2026"
-    }
-  ],
+  "notices": [],
   "logoPolicy": {
     "primary": "nordonia-logo.png",
     "description": "Only the supplied Nordonia Knights logo is used. No generated or substituted school marks."
