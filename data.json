@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:23:44.537Z",
+  "updatedAt": "2026-12-04T12:29:32.480Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -17,10 +17,8 @@
     "Girls Golf: MaxPreps skipped (season could not be confirmed)",
     "Girls Tennis: no schedule rows recognised on https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule",
     "Girls Tennis: MaxPreps skipped (season could not be confirmed)",
-    "Girls Volleyball: no schedule rows recognised on https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Basketball: no schedule rows recognised on https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
-    "Boys Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Bowling: MaxPreps skipped (season could not be confirmed)",
     "Girls Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
     "Girls Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule",
@@ -45,7 +43,7 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 18,
+    "pagesFailed": 19,
     "failures": [
       {
         "url": "https://nordoniaknightsathletics.org/",
@@ -53,7 +51,7 @@
       },
       {
         "url": "https://nordoniaknightsathletics.org/teams",
-        "error": "HTTP 404"
+        "error": "HTTP 403"
       },
       {
         "url": "https://nordoniaknightsathletics.org/events",
@@ -80,6 +78,10 @@
         "error": "HTTP 403"
       },
       {
+        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/schedule/",
+        "error": "HTTP 403"
+      },
+      {
         "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
         "error": "HTTP 403"
       },
@@ -101,10 +103,6 @@
       },
       {
         "url": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
         "error": "HTTP 403"
       }
     ],
@@ -4096,7 +4094,7 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
+        "schedule": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
         "about": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
         "roster": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=roster",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/staff/",
@@ -4107,7 +4105,7 @@
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
+          "url": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
           "priority": 1
         },
         {
@@ -5410,7 +5408,7 @@
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 4 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 6 2026-27 events this refresh",
       "type": "primary"
     },
     {
