@@ -1,9 +1,8 @@
 {
-  "updatedAt": "2026-12-04T22:13:00.411Z",
+  "updatedAt": "2026-12-04T23:20:23.245Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
-    "Football: no schedule rows recognised on https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Cross Country: no schedule rows recognised on https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Cross Country: MaxPreps skipped (season could not be confirmed)",
     "Girls Cross Country: no schedule rows recognised on https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
@@ -26,7 +25,6 @@
     "Girls Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule",
     "Girls Bowling: MaxPreps skipped (season could not be confirmed)",
     "Ice Hockey: no schedule rows recognised on https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
-    "Boys Swimming: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
     "Boys Swimming: no schedule rows recognised on https://52306.digitalsports.com/team/boys-swimming/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Swimming: MaxPreps skipped (season could not be confirmed)",
     "Girls Swimming: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
@@ -80,11 +78,11 @@
         "error": "HTTP 403"
       },
       {
-        "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
+        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/schedule/",
         "error": "HTTP 403"
       },
       {
-        "url": "https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
+        "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
         "error": "HTTP 403"
       },
       {
@@ -5410,7 +5408,7 @@
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 4 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 7 2026-27 events this refresh",
       "type": "primary"
     },
     {
