@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:09:12.202Z",
+  "updatedAt": "2026-12-05T22:11:18.866Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -44,8 +44,12 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 18,
+    "pagesFailed": 19,
     "failures": [
+      {
+        "url": "https://nordoniaknightsathletics.org/",
+        "error": "HTTP 403"
+      },
       {
         "url": "https://nordoniaknightsathletics.org/teams",
         "error": "HTTP 403"
@@ -100,10 +104,6 @@
       },
       {
         "url": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
         "error": "HTTP 403"
       }
     ],
