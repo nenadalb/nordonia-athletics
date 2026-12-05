@@ -1,9 +1,8 @@
 {
-  "updatedAt": "2026-12-05T09:15:08.619Z",
+  "updatedAt": "2026-12-05T10:19:14.428Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
-    "Football: no schedule rows recognised on https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Cross Country: no schedule rows recognised on https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Cross Country: MaxPreps skipped (season could not be confirmed)",
     "Girls Cross Country: no schedule rows recognised on https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
@@ -38,7 +37,6 @@
     "Softball: no schedule rows recognised on https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule",
     "Boys Tennis: no schedule rows recognised on https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=schedule",
     "Boys Tennis: MaxPreps skipped (season could not be confirmed)",
-    "Boys Volleyball: no schedule rows recognised on https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=schedule",
     "Boys Track and Field: no schedule rows recognised on https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
     "Boys Track and Field: MaxPreps skipped (season could not be confirmed)",
     "Girls Track and Field: no schedule rows recognised on https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
@@ -5266,6 +5264,25 @@
           "id": "boys-volleyball-2027-04-27"
         },
         {
+          "isoDate": "2027-05-03",
+          "dateLabel": "Mon May 3, 2027",
+          "time": "6:30 PM",
+          "opponent": "Cuyahoga Falls",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/volleyball/boys/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
+          "sources": [
+            "MaxPreps"
+          ],
+          "id": "boys-volleyball-2027-05-03"
+        },
+        {
           "isoDate": "2027-05-06",
           "dateLabel": "Thu May 6, 2027",
           "time": "07:00 PM",
@@ -5328,7 +5345,7 @@
         }
       ],
       "dataStatus": {
-        "schedule": "8 2026-27 events from MaxPreps + Nordonia Athletics",
+        "schedule": "9 2026-27 events from MaxPreps + Nordonia Athletics",
         "roster": "Not yet publicly retrieved",
         "staff": "Retrieved from public pages"
       }
@@ -5410,7 +5427,7 @@
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 3 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 6 2026-27 events this refresh",
       "type": "primary"
     },
     {
@@ -5446,7 +5463,7 @@
     {
       "name": "MaxPreps — Nordonia Knights",
       "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/",
-      "description": "Supplemental schedules, results, rosters and staff · 148 2026-27 events this refresh",
+      "description": "Supplemental schedules, results, rosters and staff · 149 2026-27 events this refresh",
       "type": "supplemental"
     },
     {
