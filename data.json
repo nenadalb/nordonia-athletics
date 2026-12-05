@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:19:14.428Z",
+  "updatedAt": "2026-12-05T11:18:37.183Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -31,7 +31,6 @@
     "Girls Swimming: no schedule rows recognised on https://52306.digitalsports.com/team/girls-swimming/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Wrestling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
     "Boys Wrestling: no schedule rows recognised on https://52306.digitalsports.com/team/boys-wrestling/?level_id=2&season_id=4&ds_menu=schedule",
-    "Girls Wrestling: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-wrestling",
     "Indoor Track: no schedule rows recognised on https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Baseball: no schedule rows recognised on https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=schedule",
     "Softball: no schedule rows recognised on https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule",
@@ -43,7 +42,7 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 19,
+    "pagesFailed": 18,
     "failures": [
       {
         "url": "https://nordoniaknightsathletics.org/",
@@ -78,11 +77,11 @@
         "error": "HTTP 403"
       },
       {
-        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/schedule/",
+        "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
         "error": "HTTP 403"
       },
       {
-        "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
+        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/girls/schedule/",
         "error": "HTTP 403"
       },
       {
@@ -5427,7 +5426,7 @@
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 6 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 8 2026-27 events this refresh",
       "type": "primary"
     },
     {
