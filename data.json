@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:11:23.785Z",
+  "updatedAt": "2026-12-06T22:11:54.584Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -12,6 +12,7 @@
     "Boys Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
     "Boys Golf: no schedule rows recognised on https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Golf: MaxPreps skipped (season could not be confirmed)",
+    "Girls Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
     "Girls Golf: no schedule rows recognised on https://52306.digitalsports.com/team/girls-golf/?level_id=2&season_id=3&ds_menu=schedule",
     "Girls Golf: MaxPreps skipped (season could not be confirmed)",
     "Girls Tennis: no schedule rows recognised on https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule",
@@ -43,11 +44,15 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 16,
+    "pagesFailed": 18,
     "failures": [
       {
-        "url": "https://nordoniaknightsathletics.org/teams",
+        "url": "https://nordoniaknightsathletics.org/",
         "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/teams",
+        "error": "HTTP 404"
       },
       {
         "url": "https://nordoniaknightsathletics.org/events",
@@ -63,6 +68,10 @@
       },
       {
         "url": "https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
         "error": "HTTP 403"
       },
       {
@@ -96,14 +105,6 @@
       {
         "url": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
         "error": "HTTP 403"
-      },
-      {
-        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/schedule/",
-        "error": "HTTP 404"
-      },
-      {
-        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/girls/schedule/",
-        "error": "HTTP 404"
       }
     ],
     "eventsCalendarEntries": 0,
@@ -5427,7 +5428,7 @@
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 14 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 5 2026-27 events this refresh",
       "type": "primary"
     },
     {
