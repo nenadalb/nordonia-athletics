@@ -1,23 +1,22 @@
 {
-  "updatedAt": "2026-12-08T14:07:19.125Z",
+  "updatedAt": "2026-12-08T15:35:28.444Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
-    "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
     "Boys Cross Country: no schedule rows recognised on https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Cross Country: MaxPreps skipped (season could not be confirmed)",
     "Girls Cross Country: no schedule rows recognised on https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
     "Girls Cross Country: MaxPreps skipped (season could not be confirmed)",
     "Boys Soccer: no schedule rows recognised on https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule",
     "Girls Soccer: no schedule rows recognised on https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule",
+    "Boys Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
     "Boys Golf: no schedule rows recognised on https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Golf: MaxPreps skipped (season could not be confirmed)",
     "Girls Golf: no schedule rows recognised on https://52306.digitalsports.com/team/girls-golf/?level_id=2&season_id=3&ds_menu=schedule",
     "Girls Golf: MaxPreps skipped (season could not be confirmed)",
     "Girls Tennis: no schedule rows recognised on https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule",
     "Girls Tennis: MaxPreps skipped (season could not be confirmed)",
+    "Girls Volleyball: no schedule rows recognised on https://52306.digitalsports.com/team/girls-volleyball/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Basketball: no schedule rows recognised on https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule",
-    "Boys Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
-    "Boys Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Bowling: MaxPreps skipped (season could not be confirmed)",
     "Girls Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule",
     "Girls Bowling: MaxPreps skipped (season could not be confirmed)",
@@ -26,25 +25,19 @@
     "Boys Swimming: MaxPreps skipped (season could not be confirmed)",
     "Girls Swimming: no schedule rows recognised on https://52306.digitalsports.com/team/girls-swimming/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Wrestling: no schedule rows recognised on https://52306.digitalsports.com/team/boys-wrestling/?level_id=2&season_id=4&ds_menu=schedule",
-    "Boys Wrestling: MaxPreps skipped (season could not be confirmed)",
-    "Girls Wrestling: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-wrestling",
-    "Girls Wrestling: MaxPreps skipped (season could not be confirmed)",
     "Indoor Track: no schedule rows recognised on https://52306.digitalsports.com/team/mixed-indoor-track/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Baseball: no schedule rows recognised on https://52306.digitalsports.com/team/boys-baseball/?level_id=2&season_id=1&ds_menu=schedule",
-    "Boys Baseball: MaxPreps skipped (season could not be confirmed)",
     "Softball: no schedule rows recognised on https://52306.digitalsports.com/team/girls-softball/?level_id=2&season_id=1&ds_menu=schedule",
-    "Softball: MaxPreps skipped (season could not be confirmed)",
     "Boys Tennis: no schedule rows recognised on https://52306.digitalsports.com/team/boys-tennis/?level_id=2&season_id=1&ds_menu=schedule",
     "Boys Tennis: MaxPreps skipped (season could not be confirmed)",
     "Boys Volleyball: no schedule rows recognised on https://52306.digitalsports.com/team/boys-volleyball/?level_id=2&season_id=1&ds_menu=schedule",
-    "Boys Volleyball: MaxPreps skipped (season could not be confirmed)",
     "Boys Track and Field: no schedule rows recognised on https://52306.digitalsports.com/team/boys-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
     "Boys Track and Field: MaxPreps skipped (season could not be confirmed)",
     "Girls Track and Field: no schedule rows recognised on https://52306.digitalsports.com/team/girls-track-and-field/?level_id=2&season_id=1&ds_menu=schedule",
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 41,
+    "pagesFailed": 10,
     "failures": [
       {
         "url": "https://nordoniaknightsathletics.org/",
@@ -52,11 +45,7 @@
       },
       {
         "url": "https://nordoniaknightsathletics.org/teams",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://nordoniaknightsathletics.org/events",
-        "error": "HTTP 403"
+        "error": "HTTP 404"
       },
       {
         "url": "https://www.athletic.net/team/7875/track-and-field-outdoor/2027",
@@ -67,36 +56,8 @@
         "error": "HTTP 403"
       },
       {
-        "url": "https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=roster",
-        "error": "page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=roster\", wa"
-      },
-      {
-        "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
+        "url": "https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
         "error": "HTTP 403"
-      },
-      {
-        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/schedule/",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=roster",
-        "error": "page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=roster\", wai"
-      },
-      {
-        "url": "https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule",
-        "error": "page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule\", "
-      },
-      {
-        "url": "https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=roster",
-        "error": "page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=roster\", wa"
-      },
-      {
-        "url": "https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
-        "error": "page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule\""
-      },
-      {
-        "url": "https://52306.digitalsports.com/team/boys-swimming/?level_id=2&season_id=4&ds_menu=schedule",
-        "error": "page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://52306.digitalsports.com/team/boys-swimming/?level_id=2&season_id=4&ds_menu=schedule\", "
       },
       {
         "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/schedule/",
@@ -105,9 +66,21 @@
       {
         "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/girls/schedule/",
         "error": "HTTP 404"
+      },
+      {
+        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/schedule/",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/girls/schedule/",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/schedule/",
+        "error": "HTTP 404"
       }
     ],
-    "eventsCalendarEntries": 0,
+    "eventsCalendarEntries": 10,
     "menuLinksFound": {
       "primary": 0,
       "digital": 84,
@@ -3004,7 +2977,7 @@
         {
           "isoDate": "2026-12-11",
           "dateLabel": "Fri Dec 11, 2026",
-          "time": "7:00 PM",
+          "time": "4:30 PM",
           "opponent": "Gilmour Academy",
           "home": false,
           "venue": "",
@@ -3012,10 +2985,12 @@
           "result": "",
           "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
-          "sourceName": "MaxPreps",
-          "level": "",
+          "sourceUrl": "https://nordoniaknightsathletics.org/events",
+          "sourceName": "Nordonia Athletics",
+          "level": "Freshman",
+          "meet": false,
           "sources": [
+            "Nordonia Athletics",
             "MaxPreps"
           ],
           "id": "boys-basketball-2026-12-11"
@@ -3498,7 +3473,7 @@
         }
       ],
       "dataStatus": {
-        "schedule": "23 2026-27 events from MaxPreps + Nordonia Athletics",
+        "schedule": "23 2026-27 events from Nordonia Athletics + MaxPreps",
         "roster": "Not yet publicly retrieved",
         "staff": "Retrieved from public pages"
       }
@@ -3586,7 +3561,7 @@
         {
           "isoDate": "2026-12-09",
           "dateLabel": "Wed Dec 9, 2026",
-          "time": "7:00 PM",
+          "time": "10:30 PM",
           "opponent": "Barberton",
           "home": false,
           "venue": "",
@@ -3594,18 +3569,40 @@
           "result": "",
           "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
-          "sourceName": "MaxPreps",
-          "level": "",
+          "sourceUrl": "https://nordoniaknightsathletics.org/events",
+          "sourceName": "Nordonia Athletics",
+          "level": "Junior Varsity",
+          "meet": false,
           "sources": [
+            "Nordonia Athletics",
             "MaxPreps"
           ],
           "id": "girls-basketball-2026-12-09"
         },
         {
+          "isoDate": "2026-12-10",
+          "dateLabel": "Thu Dec 10, 2026",
+          "time": "12:00 AM",
+          "opponent": "Barberton",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://nordoniaknightsathletics.org/events",
+          "sourceName": "Nordonia Athletics",
+          "level": "Varsity",
+          "meet": false,
+          "sources": [
+            "Nordonia Athletics"
+          ],
+          "id": "girls-basketball-2026-12-10"
+        },
+        {
           "isoDate": "2026-12-12",
           "dateLabel": "Sat Dec 12, 2026",
-          "time": "1:00 PM",
+          "time": "4:30 PM",
           "opponent": "Kenston",
           "home": false,
           "venue": "",
@@ -3613,10 +3610,12 @@
           "result": "",
           "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
-          "sourceName": "MaxPreps",
-          "level": "",
+          "sourceUrl": "https://nordoniaknightsathletics.org/events",
+          "sourceName": "Nordonia Athletics",
+          "level": "Junior Varsity",
+          "meet": false,
           "sources": [
+            "Nordonia Athletics",
             "MaxPreps"
           ],
           "id": "girls-basketball-2026-12-12"
@@ -4062,7 +4061,7 @@
         }
       ],
       "dataStatus": {
-        "schedule": "23 2026-27 events from Nordonia Athletics + MaxPreps",
+        "schedule": "24 2026-27 events from Nordonia Athletics + MaxPreps",
         "roster": "Retrieved from MaxPreps",
         "staff": "Retrieved from public pages"
       }
@@ -4613,7 +4612,7 @@
           "isoDate": "2026-12-11",
           "dateLabel": "Fri Dec 11, 2026",
           "time": "6:00 PM",
-          "opponent": "Nordonia vs Kenston , Mayfield (Boys Swimming)",
+          "opponent": "Kenston, Mayfield",
           "home": false,
           "venue": "Macedonia Family Recreation Center",
           "status": "Scheduled",
@@ -4622,7 +4621,7 @@
           "streamUrl": "",
           "sourceUrl": "https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
           "sourceName": "Nordonia Athletics",
-          "level": "",
+          "level": "Varsity",
           "meet": false,
           "sources": [
             "Nordonia Athletics"
@@ -4633,7 +4632,7 @@
           "isoDate": "2026-12-12",
           "dateLabel": "Sat Dec 12, 2026",
           "time": "8:00 PM",
-          "opponent": "Boys Varsity Swimming at Solon",
+          "opponent": "Solon",
           "home": false,
           "venue": "",
           "status": "Scheduled",
@@ -4642,7 +4641,7 @@
           "streamUrl": "",
           "sourceUrl": "https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
           "sourceName": "Nordonia Athletics",
-          "level": "",
+          "level": "Varsity",
           "meet": false,
           "sources": [
             "Nordonia Athletics"
@@ -4767,7 +4766,7 @@
           "isoDate": "2026-12-11",
           "dateLabel": "Fri Dec 11, 2026",
           "time": "8:00 PM",
-          "opponent": "Nordonia vs Kenston , Mayfield (Girls Swimming)",
+          "opponent": "Kenston, Mayfield",
           "home": false,
           "venue": "Macedonia Family Recreation Center",
           "status": "Scheduled",
@@ -4776,7 +4775,7 @@
           "streamUrl": "",
           "sourceUrl": "https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
           "sourceName": "Nordonia Athletics",
-          "level": "",
+          "level": "Varsity",
           "meet": false,
           "sources": [
             "Nordonia Athletics"
@@ -4951,7 +4950,7 @@
       "dataStatus": {
         "schedule": "1 2026-27 events from Nordonia Athletics",
         "roster": "Not yet publicly retrieved",
-        "staff": "Retained previous snapshot"
+        "staff": "Retrieved from public pages"
       }
     },
     {
@@ -5095,7 +5094,7 @@
       "dataStatus": {
         "schedule": "1 2026-27 events from MaxPreps",
         "roster": "Not yet publicly retrieved",
-        "staff": "Retained previous snapshot"
+        "staff": "Retrieved from public pages"
       }
     },
     {
@@ -5271,7 +5270,7 @@
       "dataStatus": {
         "schedule": "7 2026-27 events from MaxPreps",
         "roster": "Not yet publicly retrieved",
-        "staff": "Retained previous snapshot"
+        "staff": "Retrieved from public pages"
       }
     },
     {
@@ -5528,7 +5527,7 @@
       "dataStatus": {
         "schedule": "9 2026-27 events from MaxPreps + Nordonia Athletics",
         "roster": "Not yet publicly retrieved",
-        "staff": "Retained previous snapshot"
+        "staff": "Retrieved from public pages"
       }
     },
     {
@@ -5602,13 +5601,13 @@
     {
       "name": "Nordonia Knights Athletics — events calendar",
       "url": "https://nordoniaknightsathletics.org/events",
-      "description": "All-teams events calendar: a major source for upcoming events · 0 2026-27 events this refresh",
+      "description": "All-teams events calendar: a major source for upcoming events · 10 2026-27 events this refresh",
       "type": "primary"
     },
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 36 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 39 2026-27 events this refresh",
       "type": "primary"
     },
     {
@@ -5644,7 +5643,7 @@
     {
       "name": "MaxPreps — Nordonia Knights",
       "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/",
-      "description": "Supplemental schedules, results, rosters and staff · 133 2026-27 events this refresh",
+      "description": "Supplemental schedules, results, rosters and staff · 149 2026-27 events this refresh",
       "type": "supplemental"
     },
     {
