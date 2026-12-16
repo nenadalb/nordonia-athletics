@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:19:44.015Z",
+  "updatedAt": "2026-12-16T03:02:28.098Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -43,8 +43,12 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 18,
+    "pagesFailed": 19,
     "failures": [
+      {
+        "url": "https://nordoniaknightsathletics.org/",
+        "error": "HTTP 403"
+      },
       {
         "url": "https://nordoniaknightsathletics.org/teams",
         "error": "HTTP 403"
@@ -99,10 +103,6 @@
       },
       {
         "url": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
         "error": "HTTP 403"
       }
     ],
@@ -3022,20 +3022,18 @@
         {
           "isoDate": "2026-12-15",
           "dateLabel": "Tue Dec 15, 2026",
-          "time": "4:30 PM",
+          "time": "7:30 PM",
           "opponent": "Mayfield",
           "home": true,
-          "venue": "Nordonia H.S. Large Gym",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
           "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://nordoniaknightsathletics.org/events",
-          "sourceName": "Nordonia Athletics",
-          "level": "Freshman",
-          "meet": false,
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
           "sources": [
-            "Nordonia Athletics",
             "MaxPreps"
           ],
           "id": "boys-basketball-2026-12-15"
@@ -3479,7 +3477,7 @@
         }
       ],
       "dataStatus": {
-        "schedule": "22 2026-27 events from MaxPreps + Nordonia Athletics",
+        "schedule": "22 2026-27 events from MaxPreps",
         "roster": "Not yet publicly retrieved",
         "staff": "Retrieved from public pages"
       }
@@ -4983,7 +4981,7 @@
           "role": "Assistant Coach"
         },
         {
-          "name": "Contribute to the Team",
+          "name": "Latest Videos",
           "role": "Assistant Coach"
         }
       ],
@@ -5724,7 +5722,7 @@
     {
       "name": "MaxPreps — Nordonia Knights",
       "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/",
-      "description": "Supplemental schedules, results, rosters and staff · 149 2026-27 events this refresh",
+      "description": "Supplemental schedules, results, rosters and staff · 150 2026-27 events this refresh",
       "type": "supplemental"
     },
     {
