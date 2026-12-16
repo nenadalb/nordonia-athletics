@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:22:50.955Z",
+  "updatedAt": "2026-12-16T08:17:33.587Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -24,6 +24,7 @@
     "Girls Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule",
     "Girls Bowling: MaxPreps skipped (season could not be confirmed)",
     "Ice Hockey: no schedule rows recognised on https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
+    "Boys Swimming: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
     "Boys Swimming: no schedule rows recognised on https://52306.digitalsports.com/team/boys-swimming/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Swimming: MaxPreps skipped (season could not be confirmed)",
     "Girls Swimming: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
@@ -42,7 +43,7 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 18,
+    "pagesFailed": 19,
     "failures": [
       {
         "url": "https://nordoniaknightsathletics.org/",
@@ -85,6 +86,10 @@
         "error": "HTTP 403"
       },
       {
+        "url": "https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
+        "error": "HTTP 403"
+      },
+      {
         "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/swimming-and-diving/schedule/",
         "error": "HTTP 404"
       },
@@ -98,10 +103,6 @@
       },
       {
         "url": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
         "error": "HTTP 403"
       }
     ],
@@ -4909,7 +4910,7 @@
           "role": "Head Coach"
         },
         {
-          "name": "Nordonia High School",
+          "name": "Contribute to the Team",
           "role": "Head Coach"
         }
       ],
@@ -5685,7 +5686,7 @@
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 15 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 6 2026-27 events this refresh",
       "type": "primary"
     },
     {
@@ -5743,15 +5744,7 @@
       "type": "reference"
     }
   ],
-  "notices": [
-    {
-      "type": "status-change",
-      "sport": "Boys Basketball",
-      "eventId": "boys-basketball-2026-12-15",
-      "message": "Boys Basketball: Mayfield status changed from Scheduled to Final",
-      "date": "Tue Dec 15, 2026"
-    }
-  ],
+  "notices": [],
   "logoPolicy": {
     "primary": "nordonia-logo.png",
     "description": "Only the supplied Nordonia Knights logo is used. No generated or substituted school marks."
