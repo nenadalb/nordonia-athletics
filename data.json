@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:09:44.575Z",
+  "updatedAt": "2026-12-17T10:11:34.043Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -43,7 +43,7 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 19,
+    "pagesFailed": 18,
     "failures": [
       {
         "url": "https://nordoniaknightsathletics.org/",
@@ -78,10 +78,6 @@
         "error": "HTTP 403"
       },
       {
-        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/schedule/",
-        "error": "HTTP 403"
-      },
-      {
         "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
         "error": "HTTP 403"
       },
@@ -103,6 +99,10 @@
       },
       {
         "url": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
         "error": "HTTP 403"
       }
     ],
@@ -4610,7 +4610,7 @@
           "role": "Head Coach"
         },
         {
-          "name": "Nordonia High School",
+          "name": "Contribute to the Team",
           "role": "Head Coach"
         }
       ],
@@ -4681,7 +4681,7 @@
           "role": "Assistant Coach"
         },
         {
-          "name": "Latest Videos",
+          "name": "Contribute to the Team",
           "role": "Assistant Coach"
         }
       ],
