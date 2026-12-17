@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:09:27.871Z",
+  "updatedAt": "2026-12-17T03:04:39.433Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -19,6 +19,7 @@
     "Girls Tennis: MaxPreps skipped (season could not be confirmed)",
     "Boys Basketball: no schedule rows recognised on https://52306.digitalsports.com/team/boys-basketball/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
+    "Boys Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Bowling: MaxPreps skipped (season could not be confirmed)",
     "Girls Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
     "Girls Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule",
@@ -3626,8 +3627,8 @@
           "opponent": "Mayfield",
           "home": true,
           "venue": "",
-          "status": "Scheduled",
-          "result": "",
+          "status": "Final",
+          "result": "L 35-43",
           "directionsUrl": "",
           "streamUrl": "",
           "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
@@ -4093,7 +4094,7 @@
       "staff": [],
       "seasonRecord": null,
       "links": {
-        "schedule": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
+        "schedule": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
         "about": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
         "roster": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=roster",
         "staff": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/bowling/staff/",
@@ -4104,7 +4105,7 @@
       "sources": [
         {
           "name": "Nordonia Athletics",
-          "url": "https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
+          "url": "https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
           "priority": 1
         },
         {
@@ -4680,7 +4681,7 @@
           "role": "Assistant Coach"
         },
         {
-          "name": "Contribute to the Team",
+          "name": "Latest Videos",
           "role": "Assistant Coach"
         }
       ],
@@ -5385,7 +5386,7 @@
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 7 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 6 2026-27 events this refresh",
       "type": "primary"
     },
     {
@@ -5443,7 +5444,15 @@
       "type": "reference"
     }
   ],
-  "notices": [],
+  "notices": [
+    {
+      "type": "status-change",
+      "sport": "Girls Basketball",
+      "eventId": "girls-basketball-2026-12-16",
+      "message": "Girls Basketball: Mayfield status changed from Scheduled to Final",
+      "date": "Wed Dec 16, 2026"
+    }
+  ],
   "logoPolicy": {
     "primary": "nordonia-logo.png",
     "description": "Only the supplied Nordonia Knights logo is used. No generated or substituted school marks."
