@@ -1,7 +1,8 @@
 {
-  "updatedAt": "2026-12-18T22:50:18.308Z",
+  "updatedAt": "2026-12-18T23:47:32.114Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
+    "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
     "Boys Cross Country: MaxPreps skipped (season could not be confirmed)",
     "Girls Cross Country: MaxPreps skipped (season could not be confirmed)",
     "Boys Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
@@ -23,7 +24,7 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 18,
+    "pagesFailed": 19,
     "failures": [
       {
         "url": "https://52306.digitalsports.com/",
@@ -35,6 +36,10 @@
       },
       {
         "url": "https://nordoniaknightsathletics.org/teams",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/events",
         "error": "HTTP 403"
       },
       {
@@ -80,13 +85,9 @@
       {
         "url": "https://nordoniaknightsathletics.org/news/upcoming-boys-wrestling-schedule-for-the-2026-27-season-6acf7fe601814c3d120bc289",
         "error": "HTTP 403"
-      },
-      {
-        "url": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
-        "error": "HTTP 403"
       }
     ],
-    "eventsCalendarEntries": 8,
+    "eventsCalendarEntries": 0,
     "menuLinksFound": {
       "primary": 0,
       "digital": 0,
@@ -3024,17 +3025,15 @@
           "time": "7:30 PM",
           "opponent": "Copley",
           "home": true,
-          "venue": "Nordonia H.S. Large Gym",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
           "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://nordoniaknightsathletics.org/events",
-          "sourceName": "Nordonia Athletics",
-          "level": "Varsity",
-          "meet": false,
+          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
+          "sourceName": "MaxPreps",
+          "level": "",
           "sources": [
-            "Nordonia Athletics",
             "MaxPreps"
           ],
           "id": "boys-basketball-2026-12-18"
@@ -5364,13 +5363,13 @@
     {
       "name": "Nordonia Knights Athletics — events calendar",
       "url": "https://nordoniaknightsathletics.org/events",
-      "description": "All-teams events calendar: a major source for upcoming events · 8 2026-27 events this refresh",
+      "description": "All-teams events calendar: a major source for upcoming events · 0 2026-27 events this refresh",
       "type": "primary"
     },
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 8 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 0 2026-27 events this refresh",
       "type": "primary"
     },
     {
@@ -5406,7 +5405,7 @@
     {
       "name": "MaxPreps — Nordonia Knights",
       "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/",
-      "description": "Supplemental schedules, results, rosters and staff · 150 2026-27 events this refresh",
+      "description": "Supplemental schedules, results, rosters and staff · 149 2026-27 events this refresh",
       "type": "supplemental"
     },
     {
