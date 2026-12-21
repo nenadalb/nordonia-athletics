@@ -1,9 +1,7 @@
 {
-  "updatedAt": "2026-12-20T23:45:05.694Z",
+  "updatedAt": "2026-12-21T05:51:14.021Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
-    "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
-    "Football: no schedule rows recognised on https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Cross Country: no schedule rows recognised on https://52306.digitalsports.com/team/boys-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Cross Country: MaxPreps skipped (season could not be confirmed)",
     "Girls Cross Country: no schedule rows recognised on https://52306.digitalsports.com/team/girls-cross-country/?level_id=2&season_id=3&ds_menu=schedule",
@@ -44,7 +42,7 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 18,
+    "pagesFailed": 17,
     "failures": [
       {
         "url": "https://nordoniaknightsathletics.org/",
@@ -52,10 +50,6 @@
       },
       {
         "url": "https://nordoniaknightsathletics.org/teams",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://nordoniaknightsathletics.org/events",
         "error": "HTTP 403"
       },
       {
@@ -105,9 +99,13 @@
       {
         "url": "https://nordoniaknightsathletics.org/teams/girls-wrestling",
         "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/track-and-field/schedule/",
+        "error": "HTTP 404"
       }
     ],
-    "eventsCalendarEntries": 0,
+    "eventsCalendarEntries": 9,
     "menuLinksFound": {
       "primary": 0,
       "digital": 84,
@@ -3061,7 +3059,7 @@
         {
           "isoDate": "2026-12-21",
           "dateLabel": "Mon Dec 21, 2026",
-          "time": "1:30 PM",
+          "time": "11:00 AM",
           "opponent": "North Ridgeville",
           "home": false,
           "venue": "",
@@ -3069,10 +3067,12 @@
           "result": "",
           "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
-          "sourceName": "MaxPreps",
-          "level": "",
+          "sourceUrl": "https://nordoniaknightsathletics.org/events",
+          "sourceName": "Nordonia Athletics",
+          "level": "Freshman",
+          "meet": false,
           "sources": [
+            "Nordonia Athletics",
             "MaxPreps"
           ],
           "id": "boys-basketball-2026-12-21"
@@ -3080,18 +3080,20 @@
         {
           "isoDate": "2026-12-22",
           "dateLabel": "Tue Dec 22, 2026",
-          "time": "7:00 PM",
+          "time": "1:00 PM",
           "opponent": "Strongsville",
           "home": true,
-          "venue": "",
+          "venue": "Nordonia H.S. Large Gym",
           "status": "Scheduled",
           "result": "",
           "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/schedule/",
-          "sourceName": "MaxPreps",
-          "level": "",
+          "sourceUrl": "https://nordoniaknightsathletics.org/events",
+          "sourceName": "Nordonia Athletics",
+          "level": "Freshman",
+          "meet": false,
           "sources": [
+            "Nordonia Athletics",
             "MaxPreps"
           ],
           "id": "boys-basketball-2026-12-22"
@@ -3478,7 +3480,7 @@
         }
       ],
       "dataStatus": {
-        "schedule": "22 2026-27 events from MaxPreps",
+        "schedule": "22 2026-27 events from MaxPreps + Nordonia Athletics",
         "roster": "Not yet publicly retrieved",
         "staff": "Retrieved from public pages"
       }
@@ -3642,18 +3644,20 @@
         {
           "isoDate": "2026-12-22",
           "dateLabel": "Tue Dec 22, 2026",
-          "time": "5:30 PM",
+          "time": "2:30 PM",
           "opponent": "Strongsville",
           "home": true,
-          "venue": "",
+          "venue": "Nordonia H.S. Large Gym",
           "status": "Scheduled",
           "result": "",
           "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/basketball/girls/schedule/",
-          "sourceName": "MaxPreps",
-          "level": "",
+          "sourceUrl": "https://nordoniaknightsathletics.org/events",
+          "sourceName": "Nordonia Athletics",
+          "level": "Junior Varsity",
+          "meet": false,
           "sources": [
+            "Nordonia Athletics",
             "MaxPreps"
           ],
           "id": "girls-basketball-2026-12-22"
@@ -4298,8 +4302,8 @@
           "opponent": "Brooklyn",
           "home": true,
           "venue": "",
-          "status": "Scheduled",
-          "result": "",
+          "status": "Final",
+          "result": "W 11-1",
           "directionsUrl": "",
           "streamUrl": "",
           "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
@@ -4315,16 +4319,18 @@
           "dateLabel": "Tue Dec 22, 2026",
           "time": "9:00 PM",
           "opponent": "Normandy",
-          "home": false,
-          "venue": "",
+          "home": true,
+          "venue": "Gilmour Academy Ice Arena",
           "status": "Scheduled",
           "result": "",
           "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/macedonia/nordonia-knights/ice-hockey/schedule/",
-          "sourceName": "MaxPreps",
-          "level": "",
+          "sourceUrl": "https://nordoniaknightsathletics.org/events",
+          "sourceName": "Nordonia Athletics",
+          "level": "Varsity",
+          "meet": false,
           "sources": [
+            "Nordonia Athletics",
             "MaxPreps"
           ],
           "id": "ice-hockey-2026-12-22"
@@ -4501,7 +4507,7 @@
         }
       ],
       "dataStatus": {
-        "schedule": "16 2026-27 events from MaxPreps",
+        "schedule": "16 2026-27 events from MaxPreps + Nordonia Athletics",
         "roster": "Not yet publicly retrieved",
         "staff": "Retrieved from public pages"
       }
@@ -4751,7 +4757,7 @@
           "role": "Head Coach"
         },
         {
-          "name": "Contribute to the Team",
+          "name": "Nordonia High School",
           "role": "Head Coach"
         }
       ],
@@ -5521,13 +5527,13 @@
     {
       "name": "Nordonia Knights Athletics — events calendar",
       "url": "https://nordoniaknightsathletics.org/events",
-      "description": "All-teams events calendar: a major source for upcoming events · 0 2026-27 events this refresh",
+      "description": "All-teams events calendar: a major source for upcoming events · 9 2026-27 events this refresh",
       "type": "primary"
     },
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 5 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 15 2026-27 events this refresh",
       "type": "primary"
     },
     {
@@ -5585,7 +5591,15 @@
       "type": "reference"
     }
   ],
-  "notices": [],
+  "notices": [
+    {
+      "type": "status-change",
+      "sport": "Ice Hockey",
+      "eventId": "ice-hockey-2026-12-20",
+      "message": "Ice Hockey: Brooklyn status changed from Scheduled to Final",
+      "date": "Sun Dec 20, 2026"
+    }
+  ],
   "logoPolicy": {
     "primary": "nordonia-logo.png",
     "description": "Only the supplied Nordonia Knights logo is used. No generated or substituted school marks."
