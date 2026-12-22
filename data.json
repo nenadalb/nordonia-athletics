@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:48:44.433Z",
+  "updatedAt": "2026-12-22T04:04:47.138Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -24,10 +24,10 @@
     "Boys Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
     "Boys Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Bowling: MaxPreps skipped (season could not be confirmed)",
-    "Girls Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
     "Girls Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule",
     "Girls Bowling: MaxPreps skipped (season could not be confirmed)",
     "Ice Hockey: no schedule rows recognised on https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
+    "Boys Swimming: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-swimming/varsity-84/schedule",
     "Boys Swimming: no schedule rows recognised on https://52306.digitalsports.com/team/boys-swimming/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Swimming: MaxPreps skipped (season could not be confirmed)",
     "Girls Swimming: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-swimming/varsity-85/schedule",
@@ -50,8 +50,12 @@
     "pagesFailed": 65,
     "failures": [
       {
-        "url": "https://nordoniaknightsathletics.org/teams",
+        "url": "https://nordoniaknightsathletics.org/",
         "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/teams",
+        "error": "HTTP 404"
       },
       {
         "url": "https://nordoniaknightsathletics.org/events",
@@ -103,10 +107,6 @@
       },
       {
         "url": "https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=roster",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
         "error": "HTTP 403"
       }
     ],
@@ -5728,7 +5728,7 @@
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 9 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 1 2026-27 events this refresh",
       "type": "primary"
     },
     {
@@ -5786,15 +5786,7 @@
       "type": "reference"
     }
   ],
-  "notices": [
-    {
-      "type": "status-change",
-      "sport": "Boys Basketball",
-      "eventId": "boys-basketball-2026-12-21",
-      "message": "Boys Basketball: North Ridgeville status changed from Scheduled to Final",
-      "date": "Mon Dec 21, 2026"
-    }
-  ],
+  "notices": [],
   "logoPolicy": {
     "primary": "nordonia-logo.png",
     "description": "Only the supplied Nordonia Knights logo is used. No generated or substituted school marks."
