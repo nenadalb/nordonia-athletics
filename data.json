@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:07:50.782Z",
+  "updatedAt": "2026-12-25T02:43:51.260Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "Football: no schedule rows recognised on https://52306.digitalsports.com/team/boys-football/?level_id=2&season_id=3&ds_menu=schedule",
@@ -9,7 +9,6 @@
     "Girls Cross Country: MaxPreps skipped (season could not be confirmed)",
     "Boys Soccer: no schedule rows recognised on https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule",
     "Girls Soccer: no schedule rows recognised on https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule",
-    "Boys Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
     "Boys Golf: no schedule rows recognised on https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Golf: MaxPreps skipped (season could not be confirmed)",
     "Girls Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
@@ -47,12 +46,8 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 66,
+    "pagesFailed": 64,
     "failures": [
-      {
-        "url": "https://nordoniaknightsathletics.org/",
-        "error": "HTTP 403"
-      },
       {
         "url": "https://nordoniaknightsathletics.org/teams",
         "error": "HTTP 403"
@@ -106,7 +101,11 @@
         "error": "HTTP 403"
       },
       {
-        "url": "https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
+        "url": "https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=schedule",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=roster",
         "error": "HTTP 403"
       }
     ],
@@ -5415,7 +5414,7 @@
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 10 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 19 2026-27 events this refresh",
       "type": "primary"
     },
     {
