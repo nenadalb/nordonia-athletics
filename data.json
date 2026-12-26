@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:02:41.458Z",
+  "updatedAt": "2026-12-26T03:07:55.591Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -48,7 +48,7 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 67,
+    "pagesFailed": 66,
     "failures": [
       {
         "url": "https://nordoniaknightsathletics.org/",
@@ -4575,7 +4575,7 @@
           "role": "Head Coach"
         },
         {
-          "name": "Nordonia High School",
+          "name": "Contribute to the Team",
           "role": "Head Coach"
         }
       ],
