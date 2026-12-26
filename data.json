@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:07:55.591Z",
+  "updatedAt": "2026-12-26T10:05:50.963Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -50,10 +50,6 @@
   "health": {
     "pagesFailed": 66,
     "failures": [
-      {
-        "url": "https://nordoniaknightsathletics.org/",
-        "error": "HTTP 403"
-      },
       {
         "url": "https://nordoniaknightsathletics.org/teams",
         "error": "HTTP 403"
@@ -108,6 +104,10 @@
       },
       {
         "url": "https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=roster",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
         "error": "HTTP 403"
       }
     ],
