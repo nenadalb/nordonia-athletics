@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:22:24.351Z",
+  "updatedAt": "2026-12-27T14:45:00.063Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -10,7 +10,6 @@
     "Girls Cross Country: MaxPreps skipped (season could not be confirmed)",
     "Boys Soccer: no schedule rows recognised on https://52306.digitalsports.com/team/boys-soccer/?level_id=2&season_id=3&ds_menu=schedule",
     "Girls Soccer: no schedule rows recognised on https://52306.digitalsports.com/team/girls-soccer/?level_id=2&season_id=3&ds_menu=schedule",
-    "Boys Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
     "Boys Golf: no schedule rows recognised on https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Golf: MaxPreps skipped (season could not be confirmed)",
     "Girls Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
@@ -24,7 +23,6 @@
     "Boys Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
     "Boys Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/boys-bowling/?level_id=2&season_id=4&ds_menu=schedule",
     "Boys Bowling: MaxPreps skipped (season could not be confirmed)",
-    "Girls Bowling: no schedule rows recognised on https://nordoniaknightsathletics.org/news/upcoming-bowling-schedule-for-the-2026-27-season-6acf7be682ca7372142139bf",
     "Girls Bowling: no schedule rows recognised on https://52306.digitalsports.com/team/girls-bowling/?level_id=2&season_id=4&ds_menu=schedule",
     "Girls Bowling: MaxPreps skipped (season could not be confirmed)",
     "Ice Hockey: no schedule rows recognised on https://52306.digitalsports.com/team/boys-ice-hockey/?level_id=2&season_id=4&ds_menu=schedule",
@@ -48,7 +46,7 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 67,
+    "pagesFailed": 65,
     "failures": [
       {
         "url": "https://nordoniaknightsathletics.org/",
@@ -56,7 +54,7 @@
       },
       {
         "url": "https://nordoniaknightsathletics.org/teams",
-        "error": "HTTP 404"
+        "error": "HTTP 403"
       },
       {
         "url": "https://nordoniaknightsathletics.org/events",
@@ -5408,7 +5406,7 @@
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 0 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 10 2026-27 events this refresh",
       "type": "primary"
     },
     {
