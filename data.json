@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:54:36.393Z",
+  "updatedAt": "2026-12-28T00:00:45.716Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -48,7 +48,7 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 67,
+    "pagesFailed": 66,
     "failures": [
       {
         "url": "https://nordoniaknightsathletics.org/",
