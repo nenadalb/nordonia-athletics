@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:43:02.653Z",
+  "updatedAt": "2027-01-01T08:26:39.743Z",
   "schoolYear": "2026-27",
   "seasonNotes": [
     "events calendar: no entries recognised on https://nordoniaknightsathletics.org/events",
@@ -13,7 +13,6 @@
     "Boys Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/boys-golf/varsity-62/schedule",
     "Boys Golf: no schedule rows recognised on https://52306.digitalsports.com/team/boys-golf/?level_id=2&season_id=3&ds_menu=schedule",
     "Boys Golf: MaxPreps skipped (season could not be confirmed)",
-    "Girls Golf: no schedule rows recognised on https://nordoniaknightsathletics.org/teams/girls-golf/varsity-64/schedule",
     "Girls Golf: no schedule rows recognised on https://52306.digitalsports.com/team/girls-golf/?level_id=2&season_id=3&ds_menu=schedule",
     "Girls Golf: MaxPreps skipped (season could not be confirmed)",
     "Girls Tennis: no schedule rows recognised on https://52306.digitalsports.com/team/girls-tennis/?level_id=2&season_id=3&ds_menu=schedule",
@@ -48,7 +47,7 @@
     "Girls Track and Field: MaxPreps skipped (season could not be confirmed)"
   ],
   "health": {
-    "pagesFailed": 67,
+    "pagesFailed": 66,
     "failures": [
       {
         "url": "https://nordoniaknightsathletics.org/",
@@ -5747,7 +5746,7 @@
     {
       "name": "Nordonia Knights Athletics",
       "url": "https://nordoniaknightsathletics.org/",
-      "description": "Primary official athletics site: schedules and program information · 0 2026-27 events this refresh",
+      "description": "Primary official athletics site: schedules and program information · 9 2026-27 events this refresh",
       "type": "primary"
     },
     {
